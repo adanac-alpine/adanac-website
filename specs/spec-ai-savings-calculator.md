@@ -6,7 +6,7 @@ Module: AI Savings Calculator
 Business_Case_Stage: Prototype
 Dependencies: [context-project-overview, spec-website-design]
 Test_Suite: [tests/components/AiSavingsCalculator.test.tsx, tests/components/AiSavingsSections.test.tsx]
-Status: Draft (Nov 2026) — page is noindex, not linked from home
+Status: Live (Dec 2026) — indexed, in sitemap, linked from home nav and Services
 resource: https://adanacalpine.ca/ai-savings
 tags: [calculator, ai, lead-generation, pricing]
 timestamp: "2026-11-11T00:00:00Z"
@@ -21,7 +21,9 @@ reports). Visitors see a conservative, explained estimate of time saved and what
 
 ## Location
 
-- Route: `app/ai-savings/page.tsx` (not linked from the landing page nav yet; `robots: noindex`; not in sitemap).
+- Route: `app/ai-savings/page.tsx`. Indexed and listed in `app/sitemap.ts` (Dec 2026).
+- Linked from the home page: nav item "AI for Small Business" (`components/Navigation.tsx`) and a full-width
+  navy card under the three banking services (`components/Services.tsx`, button "Estimate your time savings →").
 - Landing sections: `components/AiSavingsSections.tsx`. Calculator: `components/AiSavingsCalculator.tsx`.
 - Data and maths: `lib/aiSavings.ts` (pure, unit-tested).
 - Original HTML prototype: `prototypes/ai-savings-calculator/index.html` (not committed).
@@ -108,5 +110,6 @@ an earlier pre-fill, but never text the visitor typed. Nothing is stored or put 
 ## Open items
 
 - [x] Package prices and names set (Nov 2026).
-- [ ] Link the page from the landing page (nav or Services) — structural change, needs approval.
-- [ ] Remove `noindex` and add to `app/sitemap.ts` once pricing is final.
+- [x] Link the page from the landing page — nav item + Services card (approved Dec 2026).
+- [x] Remove `noindex` and add to `app/sitemap.ts` (Dec 2026; prices kept as listed).
+- [ ] Add a real testimonial once the first client is set up (owner to collect).

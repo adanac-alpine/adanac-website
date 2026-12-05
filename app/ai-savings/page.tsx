@@ -17,8 +17,6 @@ export const metadata: Metadata = {
   description:
     'I set up an AI assistant on your email, calendar and files and train you to use it. See how many hours you could save. Fixed prices from $850.',
   alternates: { canonical: 'https://adanacalpine.ca/ai-savings' },
-  // Hidden from search until the page is promoted from the home page.
-  robots: { index: false, follow: true },
 }
 
 export default function AiSavingsPage() {

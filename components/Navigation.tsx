@@ -51,12 +51,15 @@ export default function Navigation() {
     { name: 'About', href: '#about' },
     { name: 'Services', href: '#services' },
     { name: 'How I Work', href: '#process' },
+    { name: 'AI for Small Business', href: '/ai-savings' },
     { name: 'Contact', href: '#contact' },
   ]
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    e.preventDefault()
     setIsMobileMenuOpen(false)
+    // Links to other pages navigate normally; only in-page anchors scroll.
+    if (!href.startsWith('#')) return
+    e.preventDefault()
     const element = document.querySelector(href)
     if (element) {
       element.scrollIntoView()
