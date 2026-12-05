@@ -12,6 +12,13 @@ describe('Navigation', () => {
     expect(screen.getAllByRole('link', { name: /contact/i }).length).toBeGreaterThanOrEqual(1)
   })
 
+  it('links to the AI for Small Business page', () => {
+    render(<Navigation />)
+    const links = screen.getAllByRole('link', { name: /ai for small business/i })
+    expect(links.length).toBeGreaterThanOrEqual(1)
+    links.forEach((link) => expect(link).toHaveAttribute('href', '/ai-savings'))
+  })
+
   it('renders the Contact link', () => {
     render(<Navigation />)
     expect(screen.getAllByRole('link', { name: /contact/i }).length).toBeGreaterThanOrEqual(1)

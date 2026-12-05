@@ -31,4 +31,10 @@ describe('Services', () => {
     expect(screen.getByText(/case management & workflow automation/i)).toBeInTheDocument()
     expect(screen.getByText(/data quality frameworks & deduplication/i)).toBeInTheDocument()
   })
+
+  it('links the AI assistant setup card to the /ai-savings page', () => {
+    render(<Services />)
+    expect(screen.getByRole('heading', { level: 3, name: /ai assistant setup/i })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /estimate your time savings/i })).toHaveAttribute('href', '/ai-savings')
+  })
 })

@@ -129,6 +129,28 @@ export default function Services() {
              ))}
         </div>
 
+        <FadeIn delay={0.2}>
+          <div className="mt-8 rounded-2xl bg-navy p-8 md:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="space-y-3 max-w-2xl">
+              <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+                Also for BC small businesses
+              </span>
+              <h3 className="text-xl sm:text-2xl font-bold text-white">
+                AI assistant setup
+              </h3>
+              <p className="text-sm sm:text-base text-white/80 leading-relaxed">
+                I connect an AI assistant to your email, calendar and files, set it up for the way you work, and train you to use it. Fixed prices from $850 + GST.
+              </p>
+            </div>
+            <a
+              href="/ai-savings"
+              className="inline-flex shrink-0 items-center justify-center rounded-lg bg-glacier-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-glacier-700 focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 focus-visible:ring-offset-navy focus:outline-none"
+            >
+              Estimate your time savings →
+            </a>
+          </div>
+        </FadeIn>
+
       </div>
     </section>
   )
