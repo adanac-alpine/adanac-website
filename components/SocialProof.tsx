@@ -5,16 +5,16 @@ import TrianglePattern from './brand/TrianglePattern'
 
 const projects = {
   VeriPark: [
-    { description: 'Delivery lead for VeriChannel digital banking migration at a Canadian credit union — scope classification, RAID governance, and vendor coordination across VeriPark, Central 1, and third-party integrations.', type: 'Credit Union' },
-    { description: 'Product owner advisor for VeriChannel rollout at a Canadian credit union — phased delivery planning, requirements validation, and go-live stabilization.', type: 'Credit Union' },
+    { description: 'BA for VeriChannel digital banking migration at a Canadian credit union — scope classification, RAID governance, and vendor coordination across VeriPark, Central 1, and third-party integrations.', type: 'Credit Union' },
+    { description: 'Product owner advisor for VeriChannel rollout at a Canadian credit union — phased rollout planning, requirements validation, and go-live stabilization.', type: 'Credit Union' },
   ],
   Backbase: [
     { description: "BA for Backbase commercial banking digital channels at a major Canadian bank — requirements gathering, UAT coordination, and stakeholder alignment.", type: 'Bank' },
-    { description: "BA supporting Backbase digital banking platform delivery at a top-tier US bank — scope management, requirements validation, and post-launch optimization.", type: 'Bank' },
+    { description: "BA supporting a Backbase digital banking platform project at a top-tier US bank — scope management, requirements validation, and post-launch optimization.", type: 'Bank' },
   ],
   Salesforce: [
     { description: 'Requirements coordination and stakeholder management across Salesforce Financial Services Cloud workstreams at a mid-sized Ontario credit union — data quality frameworks and case management automation.', type: 'Credit Union' },
-    { description: 'PM/BA on Salesforce Financial Services Cloud delivery at a Manitoba credit union — requirements gathering, workflow automation, and user adoption support.', type: 'Credit Union' },
+    { description: 'PM/BA on a Salesforce Financial Services Cloud project at a Manitoba credit union — requirements gathering, workflow automation, and user adoption support.', type: 'Credit Union' },
   ],
 }
 
@@ -34,10 +34,10 @@ export default function SocialProof() {
               Track Record
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              Where I&apos;ve delivered
+              Where I&apos;ve worked
             </h2>
             <p className="text-white/60 text-lg">
-              I&apos;ve worked with banks and credit unions across North America to deliver production-ready digital banking platforms.
+              I&apos;ve been part of project teams bringing digital banking platforms into production at banks and credit unions across North America.
             </p>
           </div>
         </FadeIn>

@@ -16,7 +16,7 @@ describe('WhatIBring', () => {
   it('renders all four differentiator titles', () => {
     render(<WhatIBring />)
     expect(screen.getByRole('heading', { level: 3, name: /multi-vendor governance/i })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { level: 3, name: /hands-on delivery/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 3, name: /hands-on involvement/i })).toBeInTheDocument()
     expect(screen.getByRole('heading', { level: 3, name: /coaching & team building/i })).toBeInTheDocument()
     expect(screen.getByRole('heading', { level: 3, name: /bilingual/i })).toBeInTheDocument()
   })

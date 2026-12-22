@@ -15,14 +15,14 @@ describe('Services', () => {
 
   it('renders both service titles', () => {
     render(<Services />)
-    expect(screen.getByRole('heading', { level: 3, name: /backbase delivery/i })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { level: 3, name: /salesforce implementation/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 3, name: /backbase business analysis/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 3, name: /salesforce financial services cloud/i })).toBeInTheDocument()
   })
 
   it('lists capabilities for Backbase', () => {
     render(<Services />)
     expect(screen.getByText(/business & technical requirements/i)).toBeInTheDocument()
-    expect(screen.getByText(/platform architecture/i)).toBeInTheDocument()
+    expect(screen.getByText(/advice on platform configuration/i)).toBeInTheDocument()
   })
 
   it('lists capabilities for Salesforce', () => {

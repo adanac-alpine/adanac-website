@@ -24,7 +24,7 @@ The brand serves **two audiences** with one voice:
 The voice stays the same for both. What changes is the depth of jargon: platform vocabulary for FI buyers, none at all for small business owners.
 
 **Core line:** *Bridging the gap between digital strategy and platform execution.*
-**Signature proof line:** *Delivery, not decks.*
+**Signature proof line:** *I don't just advise from the sidelines.*
 
 ---
 
@@ -32,7 +32,7 @@ The voice stays the same for both. What changes is the depth of jargon: platform
 
 | We Are | We Are Not |
 |---|---|
-| **Hands-on**: "I configure, I test, I sit in the room with your team during UAT." | Sideline advisors handing over slides and leaving |
+| **Hands-on**: "I write requirements, advise on configuration, test, and sit in the room with your team during UAT." | Sideline advisors handing over slides and leaving |
 | **Confident**: states experience and outcomes plainly | Arrogant, boastful, or full of superlatives ("world-class", "leading") |
 | **Direct and concise**: short sentences, active verbs | Padded, hedging, or corporate-passive |
 | **Concrete**: platforms, phases, numbers, deliverables | Vague promises ("drive synergies", "unlock value") |
@@ -44,7 +44,7 @@ The voice stays the same for both. What changes is the depth of jargon: platform
 ### Voice Attributes Detail
 
 **1. Hands-on practitioner** *(High: 4 sources)*
-Every claim points to doing the work. Evidence: WhatIBring ("Delivery, not decks"), Process ("not just an advisor pointing at slides"), LinkedIn spec ("practitioner, direct, no fluff").
+Every claim points to doing the work. Evidence: WhatIBring ("I don't just advise from the sidelines"), Process ("not just an advisor pointing at slides"), LinkedIn spec ("practitioner, direct, no fluff").
 
 **2. Confident, not arrogant** *(High: 3 sources, explicit)*
 Stated in the content brief, the brand identity spec and the guidelines README. The copy shows it by stating facts ("15+ years in financial services") and never self-praising.
@@ -62,14 +62,14 @@ Copy names real artifacts: RAID management, FRD review, UAT, production cutover,
 
 ## Brand Personality
 
-A senior delivery lead you would trust in a steering committee and also want next to you during a late UAT cycle. Calm, organized, quietly confident. Mountain and alpine imagery (navy, glacier blue, triangle patterns) stands for steadiness and precision. It is never adventure-brand bravado. The tone is warm but businesslike. It is helpful without being salesy and never pushy ("No agenda. Just reconnecting.").
+A senior business analyst you would trust in a steering committee and also want next to you during a late UAT cycle. Calm, organized, quietly confident. Mountain and alpine imagery (navy, glacier blue, triangle patterns) stands for steadiness and precision. It is never adventure-brand bravado. The tone is warm but businesslike. It is helpful without being salesy and never pushy ("No agenda. Just reconnecting.").
 
 ---
 
 ## Messaging Framework
 
 ### Primary Value Proposition
-**FI practice:** *I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, keep scope and vendors coordinated, and support testing through to production cutover.*
+**FI practice:** *I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, help build schedules and estimates, and keep scope and vendors coordinated. I do this as part of the project team, from Discovery to go-live.*
 
 **SMB practice:** *I set up an AI assistant on your email, calendar and files and train you to use it. Fixed prices, your own accounts.*
 
@@ -78,7 +78,7 @@ A senior delivery lead you would trust in a steering committee and also want nex
 | Pillar | Message | Proof points |
 |---|---|---|
 | Strategy → execution | Bridging the gap between digital strategy and platform execution | Discovery → Implementation → Launch & Support process |
-| Hands-on delivery | Delivery, not decks | Configures, tests, supports UAT and go-live |
+| Hands-on involvement | I don't just advise from the sidelines | Requirements, scope, schedules and estimates with the team, configuration advice, UAT |
 | Multi-vendor governance | Nothing falls through the cracks | RAID management, dependency tracking, escalation across vendors |
 | Range of experience | Understands constraints at every scale | "from a 35,000-member credit union to a top-6 Canadian bank" |
 | Capability, not dependency | Your team ends up stronger | Coaching, training, post-launch stabilization |
@@ -93,7 +93,7 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 
 | Context | Formality | Energy | Technical depth | Example |
 |---|---|---|---|---|
-| Website, FI sections | Medium-high | Medium | High (platform terms OK) | "Migration scope classification, phased delivery, and production cutover for credit unions." |
+| Website, FI sections | Medium-high | Medium | High (platform terms OK) | "Requirements, scope classification, vendor coordination, and go-live preparation." |
 | Website, `/ai-savings` (SMB) | Medium-low | Medium | **Very low** | "Long threads summarized, urgent items flagged, replies drafted in your voice. You review and send." |
 | LinkedIn authored posts | Medium | Medium | Medium | "When an implementation gets stuck, it's not the tech. It's governance." |
 | LinkedIn / email outreach | Low-medium, warm | Low-key | Low | "I'd love to connect and catch up when convenient. No agenda. Just reconnecting." |
@@ -114,12 +114,12 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 - **Adanac Alpine Advisory Inc.** (legal and formal) / **Adanac Alpine** (short form). *Never "Adanac Advisory" or "Adanac".* (RAID D99)
 - **Credit unions, banks, and FinTechs**, in that order, as the audience triplet
 - **Discovery → production** / **production cutover** / **go-live**
-- **Delivery** (as the core noun of what is sold)
+- **Business analysis, scope, requirements, schedules and estimates** (what is sold). Avoid "deliver" for banking work: it reads as building the platform alone
 
 ### Preferred Terms
 | Use | Instead of |
 |---|---|
-| implementation, delivery, migration | "solutions", "transformation journey" |
+| implementation, migration, business analysis | "solutions", "transformation journey" |
 | members (credit unions) | customers, when the audience is credit unions |
 | "a Canadian credit union", "a top-tier US bank" | client names |
 | AI assistant | "AI agent", "automation platform" (SMB page) |
@@ -134,14 +134,14 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 - The name of any current or former client in public copy (AGENTS.md rule 5)
 - Client names in any outreach
 - Fabricated metrics, testimonials or anecdotes
-- Claims of owning or leading delivery across projects, or "on time, on budget". Most banking roles were senior business analyst (decided 2026-12-22)
+- Claims of owning, leading or single-handedly delivering banking projects, configuring the platforms, or "on time, on budget". Sergey works as a senior business analyst in a team: requirements, scope, schedules and estimates, pre- and post-sales, and advice on configuration (decided 2026-12-22)
 
 ---
 
 ## Language That Works
 
 ### Top Phrases (from shipped copy)
-1. "Delivery, not decks."
+1. "It takes a team, and I'm in it day to day."
 2. "Bridging the gap between digital strategy and platform execution."
 3. "I don't just advise from the sidelines."
 4. "So nothing falls through the cracks."
@@ -178,11 +178,11 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 ## Content Examples
 
 ### Excellent Examples
-> "I don't just advise from the sidelines. I configure, I test, I sit in the room with your team during UAT. Delivery, not decks." (WhatIBring)
+> "I don't just advise from the sidelines. I write requirements, help plan the work, advise on configuration, test, and sit in the room with your team during UAT." (WhatIBring)
 
 *Why:* first person, three concrete verbs, short sentences, a memorable closing contrast.
 
-> "I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, keep scope and vendors coordinated, and support testing through to production cutover." (Services)
+> "I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, help build schedules and estimates, and keep scope and vendors coordinated. I do this as part of the project team, from Discovery to go-live." (Services)
 
 *Why:* names the audience, the hard part, and the accountability.
 
@@ -222,7 +222,7 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 4. **Company promotion on LinkedIn** → **No.** No promotional Adanac Alpine content on LinkedIn.
 5. **SMB AI offer** → **one brand.** It stays under Adanac Alpine with the same voice and the plain-language rule for SMB readers.
 6. **Contact address** → `hello@` on public pages, the personal address in 1:1 messages.
-7. **"Strategic partnership, not just vendor relationship"** → **retired.** Use "Delivery, not decks."
+7. **"Strategic partnership, not just vendor relationship"** → **retired.** "Delivery, not decks" is retired too (2026-12-22).
 8. **Language** → **English only.** Speaking Russian appears only as a skill on the "Bilingual" card in What I Bring. No content is produced in Russian.
 9. **Spelling** → **Canadian** ("favour", "centre", "colour"), keeping -ize endings ("optimize"). Current site copy already complies.
 

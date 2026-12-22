@@ -15,7 +15,7 @@ export default function Process() {
     {
       number: '02',
       title: 'Implementation',
-      description: 'Hands-on delivery — detailed requirements, vendor and integration coordination, data migration support, and testing. I work alongside your team as part of the delivery, not just an advisor pointing at slides.',
+      description: "I work alongside your team and vendors on detailed requirements, schedules, estimates, scope, configuration advice, and testing. It takes a team, and I'm in it day to day, not just an advisor pointing at slides.",
       icon: <Settings className="w-6 h-6" strokeWidth={1.5} />,
     },
     {
