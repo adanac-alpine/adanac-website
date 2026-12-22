@@ -7,11 +7,11 @@ Global workspace rules live in `Projects/AGENTS.md` — this file adds project c
 
 ## Project snapshot
 
-Single-page landing page for Adanac Alpine Advisory Inc. — fintech digital transformation consulting. Next.js (App Router) + Tailwind CSS, deployed to Vercel. Current versions: `specs/context-project-overview.md`.
+Marketing website for Adanac Alpine Advisory Inc. — fintech digital transformation consulting. A one-page home page plus `/ai-savings` (savings calculator), `/privacy` and `/terms`. Next.js (App Router) + Tailwind CSS, deployed to Vercel. Current versions: `specs/context-project-overview.md`.
 
-- **Frontend:** https://website-nu-one-11.vercel.app (Next.js → Vercel)
+- **Live site:** https://www.adanacalpine.ca (adanacalpine.ca redirects here; set in `lib/site.ts`)
+- **Vercel address:** https://website-nu-one-11.vercel.app
 - **Repo:** github.com/adanac-alpine/adanac-website
-- **Domain:** adanacalpine.ca (registered)
 
 ---
 
@@ -30,9 +30,11 @@ Single-page landing page for Adanac Alpine Advisory Inc. — fintech digital tra
 ## Workflow rules
 
 1. **Spec first.** Read `specs/index.md` and the relevant `spec-` file before writing code.
-   `context-*` files are authoritative — follow them exactly, never infer alternatives.
+   `context-*` files are authoritative on decisions and constraints. If one disagrees with the code on
+   a fact (sections, versions, counts), don't change the site to match it: tell the user and propose a
+   correction to the file.
 2. **Test before commit.** Run `npm run test -- --run` and `npm run build` before every commit.
-3. **Push to GitHub.** Vercel auto-deploys on push. Use `vercel --prod --yes` only for urgent hotfixes.
+3. **Push a branch and open a PR.** Branches get a Vercel preview; merging to `main` deploys to production. Use `vercel --prod --yes` only for urgent hotfixes.
 4. **End every task with a summary:**
    - **What shipped** — concise bullets of changes
    - **Next steps** — what the user must do (if anything)
@@ -43,7 +45,7 @@ Single-page landing page for Adanac Alpine Advisory Inc. — fintech digital tra
 
 ## Hard rules
 
-- **Push to GitHub** — Vercel auto-deploys. Use `vercel --prod --yes` only for urgent hotfixes.
+- **Ship through a PR** — merging to `main` deploys to production. Use `vercel --prod --yes` only for urgent hotfixes.
 - **No structural changes without approval** — component reordering, new sections, new dependencies
 - **Tests must pass before commit** — `npm run test -- --run`
 - **Build must pass before deploy** — `npm run build`
@@ -54,6 +56,6 @@ Single-page landing page for Adanac Alpine Advisory Inc. — fintech digital tra
 ## Testing rules
 
 - Run `npm run test -- --run` before every commit.
-- Fix tests, never production code, to make tests pass.
+- When a test fails, find out which side is wrong. If the change broke the site, fix the code; if the site was changed on purpose, update the test. Don't weaken or delete a test just to make it pass.
 - Naming: `tests/components/[Component].test.tsx`
-- All tests must pass — check `project-rules.md` for current count.
+- All tests must pass. `npm run test -- --run` prints the current count.
