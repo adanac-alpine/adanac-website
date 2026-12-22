@@ -23,8 +23,8 @@ export default function Home() {
         <Process />
         <ToolsWorkflow />
         <WhatIBring />
-        <Contact />
         <Scoutloop />
+        <Contact />
       </main>
       <Footer />
     </div>

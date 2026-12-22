@@ -116,7 +116,7 @@ Vercel-GitHub integration is active. Pushes to `main` auto-deploy to production.
 | Production | https://www.adanacalpine.ca |
 | Vercel Dashboard | https://vercel.com/segey-ps-projects/adanac-website |
 | GitHub Repo | https://github.com/adanac-alpine/adanac-website |
-| Formspree Endpoint | https://formspree.io/f/xbjnkygq |
+| Formspree Endpoint | https://formspree.io/f/meajdzkz |
 
 ---
 

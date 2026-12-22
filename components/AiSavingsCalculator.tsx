@@ -197,7 +197,7 @@ export default function AiSavingsCalculator() {
     'w-full rounded-[10px] border border-light-gray bg-white text-[15px] text-navy focus-within:border-glacier focus-within:ring-[3px] focus-within:ring-glacier-50'
 
   return (
-    <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
       {/* Inputs: three accordion steps */}
       <div>
         <div className={`${CARD} overflow-hidden`}>
@@ -362,8 +362,8 @@ export default function AiSavingsCalculator() {
           </StepSection>
         </div>
 
-        {/* Phones: keep the payoff in sight while adjusting the inputs. */}
-        {openStep !== null && (
+        {/* Phones: keep the payoff in sight while adjusting the inputs. Not in step 1, where it covered the fields. */}
+        {openStep !== null && openStep !== 1 && (
           <div className="sticky bottom-3 z-10 mt-3 lg:hidden">
             <button
               type="button"

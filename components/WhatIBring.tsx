@@ -3,6 +3,7 @@
 import { Handshake, Wrench, GraduationCap, Languages } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { FadeIn, StaggerChildren, StaggerItem } from './animation/FadeIn'
+import PhoneFold from './PhoneFold'
 import TrianglePattern from './brand/TrianglePattern'
 
 export default function WhatIBring() {
@@ -46,26 +47,29 @@ export default function WhatIBring() {
         </FadeIn>
 
 <StaggerChildren stagger={0.1}>
-           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
              {differentiators.map((item, idx) => (
                <StaggerItem key={idx}>
-                 <motion.div
-                   className="space-y-4 border rounded-xl border-white/10 bg-white/5 backdrop-blur-sm p-6"
-                 >
-                   <motion.div
-                     whileHover={{ scale: 1.05 }}
-                     transition={{ duration: 0.3 }}
-                     className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-glacier-300"
+                 <div className="border rounded-xl border-white/10 bg-white/5 backdrop-blur-sm p-5 md:p-6">
+                   <PhoneFold
+                     title={item.title}
+                     headingClassName="text-lg font-bold"
+                     bodyClassName="mt-4"
+                     icon={
+                       <motion.div
+                         whileHover={{ scale: 1.05 }}
+                         transition={{ duration: 0.3 }}
+                         className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-glacier-300"
+                       >
+                         {item.icon}
+                       </motion.div>
+                     }
                    >
-                     {item.icon}
-                   </motion.div>
-                   <h3 className="text-lg font-bold">
-                     {item.title}
-                   </h3>
-                   <p className="text-white/60 text-sm leading-relaxed">
-                     {item.description}
-                   </p>
-                 </motion.div>
+                     <p className="text-white/60 text-sm leading-relaxed">
+                       {item.description}
+                     </p>
+                   </PhoneFold>
+                 </div>
                </StaggerItem>
              ))}
            </div>

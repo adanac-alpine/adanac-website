@@ -8,6 +8,7 @@ import {
   LandingHeader,
   LandingHero,
   PlateSection,
+  TestimonialSection,
 } from '@/components/AiSavingsSections'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
@@ -49,6 +50,7 @@ export default function AiSavingsPage() {
           <AiSavingsCalculator />
         </CalculatorSection>
         <HowItWorksSection />
+        <TestimonialSection />
         <AboutBlock />
         <FaqSection />
         <Contact

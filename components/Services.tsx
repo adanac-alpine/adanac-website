@@ -2,7 +2,8 @@
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
-import { FadeIn, StaggerChildren, StaggerItem } from './animation/FadeIn'
+import { FadeIn } from './animation/FadeIn'
+import PhoneFold from './PhoneFold'
 
 // Move static services array outside of the component to prevent recreation on every render cycle.
 const SERVICES_DATA = [
@@ -76,34 +77,29 @@ export default function Services() {
           </div>
         </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
 {SERVICES_DATA.map((service, idx) => (
                <FadeIn key={idx} delay={idx * 0.15}>
                  <motion.div
-                   className="group bg-off-white rounded-2xl p-8 border border-gray-100 flex flex-col h-full"
+                   className="group bg-off-white rounded-2xl p-5 md:p-8 border border-gray-100 flex flex-col h-full"
                  >
-                   <div className="space-y-6">
-                     <motion.div
-                       whileHover={{ scale: 1.05 }}
-                       transition={{ duration: 0.3 }}
-                       className="h-14 w-14 rounded-xl bg-navy/5 flex items-center justify-center transition-colors group-hover:bg-glacier/10"
-                     >
-                       {service.icon}
-                     </motion.div>
-
-                     <div className="space-y-3">
-                       <motion.h3
-                         whileHover={{ 
-                           color: '#2b5682'
-                         }}
-                         className="text-xl font-bold text-navy group-hover:text-glacier-700 transition-colors duration-200"
+                   <PhoneFold
+                     title={service.title}
+                     headingClassName="text-xl font-bold text-navy transition-colors duration-200 group-hover:text-glacier-700"
+                     bodyClassName="mt-4 space-y-6 md:mt-3"
+                     icon={
+                       <motion.div
+                         whileHover={{ scale: 1.05 }}
+                         transition={{ duration: 0.3 }}
+                         className="h-14 w-14 rounded-xl bg-navy/5 flex items-center justify-center transition-colors group-hover:bg-glacier/10"
                        >
-                         {service.title}
-                       </motion.h3>
-                       <p className="text-sm sm:text-base text-dark-gray leading-relaxed">
-                         {service.description}
-                       </p>
-                     </div>
+                         {service.icon}
+                       </motion.div>
+                     }
+                   >
+                     <p className="text-sm sm:text-base text-dark-gray leading-relaxed">
+                       {service.description}
+                     </p>
 
                      <div className="pt-2">
                        <div className="text-xs font-bold text-navy uppercase tracking-wider mb-3">
@@ -113,9 +109,7 @@ export default function Services() {
                          {service.capabilities.map((cap, capIdx) => (
                            <motion.li
                              key={capIdx}
-                             whileHover={{ 
-                               x: 2
-                             }}
+                             whileHover={{ x: 2 }}
                              transition={{ duration: 0.2 }}
                              className="flex items-center gap-2 text-sm text-dark-gray"
                            >
@@ -125,7 +119,7 @@ export default function Services() {
                          ))}
                        </ul>
                      </div>
-                   </div>
+                   </PhoneFold>
                  </motion.div>
                </FadeIn>
              ))}

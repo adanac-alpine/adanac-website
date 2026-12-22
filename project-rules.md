@@ -47,6 +47,6 @@ npm run build && vercel --prod --yes
 
 ## Key Constraints
 
-- **Anonymize clients** — never name any current or former client
+- **Anonymize clients** — never name any current or former client, except a first name in a testimonial the client approved in writing
 - **Protected files** — AGENTS.md, project-rules.md require approval to modify
 - **No new dependencies** — without explicit approval
