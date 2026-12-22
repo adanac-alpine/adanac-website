@@ -50,11 +50,11 @@
   <text x="100" y="280" font-family="Inter, system-ui, sans-serif" font-size="48" fill="white"><tspan font-weight="700" letter-spacing="0.06em">ADANAC ALPINE</tspan><tspan dx="18" font-weight="300" letter-spacing="0.12em">ADVISORY</tspan></text>
   
   <!-- Tagline -->
-  <text x="100" y="330" font-family="Inter, system-ui, sans-serif" font-size="22" fill="rgba(255,255,255,0.6)">Digital Banking Platform Delivery</text>
+  <text x="100" y="330" font-family="Inter, system-ui, sans-serif" font-size="22" fill="rgba(255,255,255,0.85)">Digital Banking Platform Delivery</text>
   
   <!-- Services -->
-  <text x="100" y="390" font-family="Inter, system-ui, sans-serif" font-size="16" fill="rgba(255,255,255,0.4)" letter-spacing="0.05em">BACKBASE · SALESFORCE · DIGITAL BANKING</text>
+  <text x="100" y="390" font-family="Inter, system-ui, sans-serif" font-size="16" fill="rgba(255,255,255,0.7)" letter-spacing="0.05em">VERIPARK · BACKBASE · SALESFORCE</text>
   
   <!-- Website -->
-  <text x="100" y="560" font-family="Inter, system-ui, sans-serif" font-size="14" fill="rgba(255,255,255,0.3)" letter-spacing="0.1em">adanacalpine.ca</text>
+  <text x="100" y="560" font-family="Inter, system-ui, sans-serif" font-size="14" fill="rgba(255,255,255,0.65)" letter-spacing="0.1em">adanacalpine.ca</text>
 </svg>

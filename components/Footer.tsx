@@ -37,14 +37,14 @@ export default function Footer() {
                 <AdanacMark size={32} fill="#ffffff" tile={false} />
                 <AdanacWordmark color="#ffffff" incColor="rgba(255,255,255,0.35)" fontSize={14} showInc={true} />
               </div>
-              <p className="text-sm text-white/40 leading-relaxed">
+              <p className="text-sm text-white/70 leading-relaxed">
                 Elevated Technology Consulting — British Columbia
               </p>
             </StaggerItem>
 
             {/* Nav links */}
             <StaggerItem className="md:col-span-3 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-white/30">Navigate</h4>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-white/60">Navigate</h3>
               {[
                 { name: 'About', href: '#about' },
                 { name: 'Services', href: '#services' },
@@ -66,7 +66,7 @@ export default function Footer() {
 
             {/* Contact */}
             <StaggerItem className="md:col-span-4 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-white/30">Contact</h4>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-white/60">Contact</h3>
               <motion.a
                 href="mailto:hello@adanacalpine.ca"
                 whileHover={{ x: 4 }}
@@ -113,14 +113,14 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <FadeIn delay={0.3}>
-          <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-semibold tracking-wide text-white/30">
+          <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-semibold tracking-wide text-white/60">
             <div>
               © {currentYear} Adanac Alpine Advisory Inc. All rights reserved.
             </div>
             <div className="flex gap-4">
-              <a href="/privacy" className="hover:text-white/60 focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 focus-visible:ring-offset-navy rounded focus:outline-none">Privacy Policy</a>
+              <a href="/privacy" className="hover:text-white focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 focus-visible:ring-offset-navy rounded focus:outline-none">Privacy Policy</a>
               <span>·</span>
-              <a href="/terms" className="hover:text-white/60 focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 focus-visible:ring-offset-navy rounded focus:outline-none">Terms of Service</a>
+              <a href="/terms" className="hover:text-white focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 focus-visible:ring-offset-navy rounded focus:outline-none">Terms of Service</a>
             </div>
           </div>
         </FadeIn>

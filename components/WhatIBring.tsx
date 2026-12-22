@@ -36,7 +36,7 @@ export default function WhatIBring() {
 
         <FadeIn>
           <div className="max-w-3xl mb-16 space-y-4">
-            <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+            <span className="text-xs font-bold tracking-widest text-glacier-300 uppercase">
               Why Me
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -55,7 +55,7 @@ export default function WhatIBring() {
                    <motion.div
                      whileHover={{ scale: 1.05 }}
                      transition={{ duration: 0.3 }}
-                     className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-glacier"
+                     className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-glacier-300"
                    >
                      {item.icon}
                    </motion.div>

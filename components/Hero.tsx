@@ -1,22 +1,8 @@
 'use client'
 
-import { motion } from 'framer-motion'
 import AdanacMark from './brand/AdanacMark'
 import AdanacWordmark from './brand/AdanacWordmark'
 import TrianglePattern from './brand/TrianglePattern'
-
-const container = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { staggerChildren: 0.15, delayChildren: 0.3 },
-  },
-}
-
-const item = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.25, 0.4, 0.25, 1] as const } },
-}
 
 export default function Hero() {
   const handleScrollToContact = (e: React.MouseEvent<HTMLButtonElement>) => {
@@ -35,39 +21,34 @@ export default function Hero() {
       {/* Brand triangle pattern background */}
       <TrianglePattern variant="dark" opacity={0.04} className="absolute inset-0 w-full h-full" />
 
-      {/* Hero content */}
-      <motion.div
-        variants={container}
-        initial="hidden"
-        animate="visible"
-        className="relative z-10 flex flex-col items-center gap-6 text-center max-w-4xl px-6"
+      {/* Hero content. Never start it at opacity 0: the headline must paint before scripts load. */}
+      <div
+        className="hero-rise relative z-10 flex flex-col items-center gap-6 text-center max-w-4xl px-6"
       >
-        <motion.div variants={item}>
+        <div>
           <AdanacMark size={72} tile={false} fill="#ffffff" />
-        </motion.div>
+        </div>
 
-        <motion.div variants={item}>
+        <div>
           <AdanacWordmark color="#ffffff" incColor="rgba(255,255,255,0.35)" fontSize={18} />
-        </motion.div>
+        </div>
 
-        <motion.h1
-          variants={item}
+        <h1
           className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight mt-4"
         >
           Launch your digital banking platform.
-        </motion.h1>
+        </h1>
 
-        <motion.p
-          variants={item}
+        <p
           className="text-lg sm:text-xl text-white/70 font-normal max-w-2xl leading-relaxed"
         >
           Implementation consulting for credit unions, banks, and FinTechs. I help financial institutions go from digital strategy to production — on time, on budget.
-        </motion.p>
+        </p>
 
-        <motion.div variants={item} className="flex flex-col sm:flex-row justify-center gap-4 mt-4">
+        <div className="flex flex-col sm:flex-row justify-center gap-4 mt-4">
           <button
             onClick={handleScrollToContact}
-            className="bg-glacier hover:bg-glacier-600 text-white font-semibold tracking-wide px-8 py-4 rounded-lg shadow-lg shadow-glacier/25 transition-all duration-300 transform hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 focus-visible:ring-offset-navy focus:outline-none"
+            className="bg-glacier-600 hover:bg-glacier-700 text-white font-semibold tracking-wide px-8 py-4 rounded-lg shadow-lg shadow-glacier/25 transition-all duration-300 transform hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 focus-visible:ring-offset-navy focus:outline-none"
           >
             Get in touch
           </button>
@@ -81,8 +62,8 @@ export default function Hero() {
           >
             Learn more
           </a>
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
 
       {/* Glacier blue accent bar */}
       <div className="absolute bottom-0 left-0 right-0 h-[3px] bg-glacier" />

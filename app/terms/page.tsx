@@ -4,13 +4,14 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Terms of Service — Adanac Alpine Advisory',
   description: 'Terms of service for Adanac Alpine Advisory Inc.',
+  alternates: { canonical: '/terms' },
 }
 
 export default function TermsOfService() {
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-6 md:px-12 py-24 max-w-3xl">
-        <Link href="/" className="text-glacier text-sm font-semibold hover:underline mb-8 inline-block focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none">
+        <Link href="/" className="text-glacier-700 text-sm font-semibold hover:underline mb-8 inline-block focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none">
           ← Back to home
         </Link>
 
@@ -86,7 +87,7 @@ export default function TermsOfService() {
             <h2 className="text-xl font-bold text-navy mb-3">9. Contact</h2>
             <p>
               For questions about these Terms, contact us at{' '}
-              <a href="mailto:hello@adanacalpine.ca" className="text-glacier hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none">
+              <a href="mailto:hello@adanacalpine.ca" className="text-glacier-700 hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none">
                 hello@adanacalpine.ca
               </a>.
             </p>
