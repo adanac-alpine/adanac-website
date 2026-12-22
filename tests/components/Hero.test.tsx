@@ -13,6 +13,11 @@ describe('Hero', () => {
     expect(screen.getByText(/implementation consulting/i)).toBeInTheDocument()
   })
 
+  it('makes no on-time or on-budget promise', () => {
+    const { container } = render(<Hero />)
+    expect(container).not.toHaveTextContent(/on time|on budget/i)
+  })
+
   it('renders "Get in touch" CTA button', () => {
     render(<Hero />)
     expect(screen.getByRole('button', { name: /get in touch/i })).toBeInTheDocument()

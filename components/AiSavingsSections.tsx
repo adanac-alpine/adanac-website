@@ -373,7 +373,7 @@ const dayCount = (d: number) => `${d} ${d === 1 ? 'day' : 'days'}`
 export const FAQS: { q: string; a: React.ReactNode }[] = [
   {
     q: 'Is my business data safe?',
-    a: "Your email and files stay in your own accounts. The assistant reads them only when you ask, through your own AI subscription, under the provider's business privacy terms. I'll set you up on a plan and settings where your data isn't used to train AI models. I don't keep your logins or copies of your data: what I bring, and keep, is the workflows and know-how.",
+    a: "Your email and files stay in your own accounts. The assistant reads them only when you ask, or on a schedule you've chosen to turn on, through your own AI subscription, under the provider's business privacy terms. I'll set you up on a plan and settings where your data isn't used to train AI models. I don't keep your logins or copies of your data: what I bring, and keep, is the workflows and know-how.",
   },
   {
     q: 'How long does setup take?',

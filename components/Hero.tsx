@@ -42,7 +42,7 @@ export default function Hero() {
         <p
           className="text-lg sm:text-xl text-white/70 font-normal max-w-2xl leading-relaxed"
         >
-          Implementation consulting for credit unions, banks, and FinTechs. I help financial institutions go from digital strategy to production — on time, on budget.
+          Implementation consulting for credit unions, banks, and FinTechs. I help financial institutions go from digital strategy to production, with clear requirements, careful testing and vendors kept in step.
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center gap-4 mt-4">
