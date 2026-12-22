@@ -223,6 +223,11 @@ Personal project showcase with tech stack logos.
 - Hero text is visible from first paint (no opacity-0 entrance)
 - Alt text on images
 
+### Security
+
+- Security headers are set in `next.config.js` for every page and covered by `tests/securityHeaders.test.ts`
+- The content security policy lists every outside service the site may contact (Formspree, Sentry). Add new services there or browsers will block them
+
 ### Contact Form
 
 - Client-side validation
