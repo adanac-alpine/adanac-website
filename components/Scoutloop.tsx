@@ -34,7 +34,7 @@ export default function Scoutloop() {
                 <div className="flex items-center gap-4">
                   <ScoutloopMark className="w-12 h-12 text-forest" />
                   <div className="space-y-1">
-                    <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+                    <span className="text-xs font-bold tracking-widest text-glacier-700 uppercase">
                       Built in BC
                     </span>
                     <h2 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">
@@ -61,7 +61,7 @@ export default function Scoutloop() {
                     { name: 'Python', icon: 'python' },
                     { name: 'FastAPI', icon: 'fastapi' },
                   ].map((tech) => (
-                    <div key={tech.name} className="flex items-center gap-1.5 bg-glacier/5 text-glacier rounded-lg px-2.5 py-1.5">
+                    <div key={tech.name} className="flex items-center gap-1.5 bg-glacier/5 text-glacier-700 rounded-lg px-2.5 py-1.5">
                       <Image
                         src={`/logos/tools/${tech.icon}.svg`}
                         alt={`${tech.name} logo`}
@@ -83,7 +83,7 @@ export default function Scoutloop() {
                   href="https://scoutloop.me"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-glacier font-semibold hover:underline group focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
+                  className="inline-flex items-center gap-2 text-glacier-700 font-semibold hover:underline group focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
                 >
                   Visit Scoutloop
                   <span className="sr-only">(opens in a new tab)</span>
@@ -116,7 +116,7 @@ export default function Scoutloop() {
                     <p className="text-white/90 font-semibold text-lg">
                       Know before you go.
                     </p>
-                    <p className="text-white/50 text-sm">
+                    <p className="text-white/70 text-sm">
                       scoutloop.me
                     </p>
                   </div>

@@ -30,7 +30,7 @@ export default function SocialProof() {
 
         <FadeIn>
           <div className="max-w-3xl mb-16 space-y-4">
-            <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+            <span className="text-xs font-bold tracking-widest text-glacier-300 uppercase">
               Track Record
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -48,10 +48,10 @@ export default function SocialProof() {
               <StaggerItem key={idx}>
                 <div className="h-full bg-white/5 border border-white/10 rounded-xl p-6">
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="text-xs font-bold uppercase tracking-wider text-glacier bg-glacier/10 px-2.5 py-1 rounded">
+                    <span className="text-xs font-bold uppercase tracking-wider text-glacier-300 bg-glacier/10 px-2.5 py-1 rounded">
                       {client.platform}
                     </span>
-                    <span className="text-xs text-white/40 uppercase tracking-wider">
+                    <span className="text-xs text-white/70 uppercase tracking-wider">
                       {client.type}
                     </span>
                   </div>

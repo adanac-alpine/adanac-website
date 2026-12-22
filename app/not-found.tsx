@@ -28,7 +28,7 @@ export default function NotFound() {
           transition={{ duration: 0.5 }}
           className="space-y-2"
         >
-          <span className="text-xs font-bold tracking-widest text-[#4a90d9] uppercase">
+          <span className="text-xs font-bold tracking-widest text-glacier-300 uppercase">
             Error 404
           </span>
           <h1 className="text-7xl sm:text-8xl font-extrabold text-white tracking-tight">
@@ -58,7 +58,7 @@ export default function NotFound() {
         >
           <Link
             href="/"
-            className="inline-flex items-center justify-center px-6 py-3 bg-[#4a90d9] text-white rounded-lg font-semibold hover:bg-[#3a73ae] transition-colors duration-200 shadow-lg shadow-[#4a90d9]/20"
+            className="inline-flex items-center justify-center px-6 py-3 bg-glacier-600 text-white rounded-lg font-semibold hover:bg-glacier-700 transition-colors duration-200 shadow-lg shadow-[#4a90d9]/20"
           >
             Return Home
           </Link>

@@ -12,11 +12,30 @@ import {
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
 
+const title = 'AI Assistant Setup for Small Business in BC — Adanac Alpine Advisory'
+const description =
+  'I set up an AI assistant on your email, calendar and files and train you to use it. See how many hours you could save. Fixed prices from $850.'
+const image = {
+  url: '/og-ai-savings.png',
+  width: 1200,
+  height: 630,
+  alt: 'AI assistant setup for BC small businesses — Adanac Alpine Advisory',
+}
+
 export const metadata: Metadata = {
-  title: 'AI Assistant Setup for Small Business in BC — Adanac Alpine Advisory',
-  description:
-    'I set up an AI assistant on your email, calendar and files and train you to use it. See how many hours you could save. Fixed prices from $850.',
-  alternates: { canonical: 'https://adanacalpine.ca/ai-savings' },
+  title,
+  description,
+  alternates: { canonical: '/ai-savings' },
+  openGraph: {
+    title,
+    description,
+    url: '/ai-savings',
+    siteName: 'Adanac Alpine Advisory',
+    locale: 'en_CA',
+    type: 'website',
+    images: [image],
+  },
+  twitter: { card: 'summary_large_image', title, description, images: [image.url] },
 }
 
 export default function AiSavingsPage() {

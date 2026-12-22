@@ -71,7 +71,7 @@ One branch `chore/next-16`, three commits so any step can be bisected or reverte
 - [ ] Vercel preview: home, `/privacy`, `/terms`, a 404, all sections render; Inter (incl. 300),
       logos, headshot, Hero and Track Record animations, Tools marquee
 - [ ] Contact form submits (Formspree) from the preview
-- [ ] Sentry: `/sentry-example-page` error shows in Sentry from the preview (client and server)
+- [ ] Sentry: Test error shows in Sentry from the preview (client and server); the public `/sentry-example-page` was removed 2026-12-22
 - [ ] Vercel Analytics records a page view on the preview
 - [x] Before/after screenshots of each section match (no visual changes intended)
 - [x] Design sync re-run (`.design-sync/NOTES.md`): bundle now vendors React 19; check all 18 cards

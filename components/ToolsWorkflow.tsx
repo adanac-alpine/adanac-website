@@ -88,7 +88,7 @@ export default function ToolsWorkflow() {
 
         <FadeIn>
           <div className="max-w-3xl mb-16 space-y-4">
-            <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+            <span className="text-xs font-bold tracking-widest text-glacier-700 uppercase">
               Tools & Workflow
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">

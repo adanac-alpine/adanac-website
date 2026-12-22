@@ -32,7 +32,7 @@ export default function Process() {
 
         <FadeIn>
           <div className="max-w-3xl mb-16 space-y-4">
-            <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+            <span className="text-xs font-bold tracking-widest text-glacier-700 uppercase">
               How I Work
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">
@@ -60,12 +60,12 @@ export default function Process() {
                     <motion.div
                       whileHover={{ scale: 1.1 }}
                       transition={{ type: 'spring', stiffness: 400, damping: 20 }}
-                      className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-navy/5 border border-navy/10 text-glacier"
+                      className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-navy/5 border border-navy/10 text-glacier-700"
                     >
                       {step.icon}
                     </motion.div>
                     <div>
-                      <span className="text-xs font-bold text-glacier/60 uppercase tracking-widest">
+                      <span className="text-xs font-bold text-glacier-700 uppercase tracking-widest">
                         Step {step.number}
                       </span>
                     </div>

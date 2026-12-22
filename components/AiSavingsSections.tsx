@@ -130,7 +130,7 @@ export function LandingHero() {
     <section id="hero" className="relative overflow-hidden bg-navy pb-20 pt-32 text-white sm:pb-24 sm:pt-36">
       <TrianglePattern variant="dark" opacity={0.04} className="absolute inset-0 h-full w-full" />
       <div className="relative z-10 container mx-auto grid items-center gap-12 px-6 md:px-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
-        <FadeIn y={16} scale={1}>
+        <div className="hero-rise">
           <div className="space-y-6">
             <Eyebrow onDark>AI assistant setup for BC small businesses</Eyebrow>
             <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-[56px]">
@@ -160,9 +160,9 @@ export function LandingHero() {
               ))}
             </ul>
           </div>
-        </FadeIn>
+        </div>
 
-        <FadeIn delay={0.15} y={16} scale={0.97}>
+        <div className="hero-rise">
           <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm sm:p-8">
             <div className="text-xs font-semibold uppercase tracking-widest text-white/60">Example: professional services</div>
             <div className="mt-2 text-6xl font-extrabold tracking-tight tabular-nums">
@@ -186,7 +186,7 @@ export function LandingHero() {
               {DEFAULT_RATE}/h. Your numbers will differ. Try the calculator below.
             </p>
           </div>
-        </FadeIn>
+        </div>
       </div>
     </section>
   )

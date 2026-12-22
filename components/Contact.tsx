@@ -146,7 +146,7 @@ export default function Contact({
 
         <FadeIn>
           <div className="text-center mb-12 space-y-4">
-            <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+            <span className="text-xs font-bold tracking-widest text-glacier-700 uppercase">
               {eyebrow}
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">
@@ -190,7 +190,7 @@ export default function Contact({
                   </div>
                   <button
                     onClick={() => setStatus('idle')}
-                    className="text-glacier font-semibold hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
+                    className="text-glacier-700 font-semibold hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
                   >
                     Send another message
                   </button>
@@ -218,12 +218,12 @@ export default function Contact({
                     <h3 className="text-2xl font-bold text-navy">Couldn&apos;t send message</h3>
                     <p className="text-dark-gray max-w-sm mx-auto">
                       Double-check your email address and try again. If it keeps failing, email me directly at{' '}
-                      <a href="mailto:hello@adanacalpine.ca" className="text-glacier font-semibold hover:underline">hello@adanacalpine.ca</a>
+                      <a href="mailto:hello@adanacalpine.ca" className="text-glacier-700 font-semibold hover:underline">hello@adanacalpine.ca</a>
                     </p>
                   </div>
                   <button
                     onClick={() => setStatus('idle')}
-                    className="text-glacier font-semibold hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
+                    className="text-glacier-700 font-semibold hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
                   >
                     Try again
                   </button>

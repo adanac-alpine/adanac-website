@@ -201,9 +201,9 @@ Personal project showcase with tech stack logos.
 
 ### SEO
 
-- Meta title: "Adanac Alpine Advisory — Digital Enablement for Financial Services"
-- Meta description: "Implementation consulting for credit unions, banks, and FinTechs."
-- Open Graph image
+- Meta title: "Adanac Alpine Advisory — Digital Banking Platform Delivery"
+- Meta description and canonical addresses: set per page; base address `lib/site.ts` (www)
+- Open Graph images: `og-image-v3.png` (home), `og-ai-savings.png` (/ai-savings)
 - Sitemap.xml
 - Robots.txt
 
@@ -219,7 +219,8 @@ Personal project showcase with tech stack logos.
 - Semantic HTML
 - ARIA labels where needed
 - Keyboard navigation
-- Sufficient color contrast (WCAG AA)
+- Sufficient color contrast (WCAG AA): small text and buttons use `glacier-600`/`700` on light, `glacier-300` on navy; never plain `glacier`
+- Hero text is visible from first paint (no opacity-0 entrance)
 - Alt text on images
 
 ### Contact Form

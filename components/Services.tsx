@@ -62,7 +62,7 @@ export default function Services() {
 
         <FadeIn>
           <div className="max-w-3xl mb-16 space-y-4">
-            <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+            <span className="text-xs font-bold tracking-widest text-glacier-700 uppercase">
               Services
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">
@@ -92,9 +92,9 @@ export default function Services() {
                      <div className="space-y-3">
                        <motion.h3
                          whileHover={{ 
-                           color: '#4a90d9'
+                           color: '#2b5682'
                          }}
-                         className="text-xl font-bold text-navy group-hover:text-glacier transition-colors duration-200"
+                         className="text-xl font-bold text-navy group-hover:text-glacier-700 transition-colors duration-200"
                        >
                          {service.title}
                        </motion.h3>
@@ -132,7 +132,7 @@ export default function Services() {
         <FadeIn delay={0.2}>
           <div className="mt-8 rounded-2xl bg-navy p-8 md:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div className="space-y-3 max-w-2xl">
-              <span className="text-xs font-bold tracking-widest text-glacier uppercase">
+              <span className="text-xs font-bold tracking-widest text-glacier-300 uppercase">
                 Also for BC small businesses
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-white">
