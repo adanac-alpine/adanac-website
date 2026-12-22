@@ -103,6 +103,11 @@ export default function About() {
                   My experience spans the full spectrum: a small FinTech startup, a Canadian credit union, a fast-growing bank in Belarus, and high-scale enterprise commercial banking in North America. That range means I understand the constraints and realities at every level — from a 35,000-member credit union to a top-6 Canadian bank.
                 </p>
               </StaggerItem>
+              <StaggerItem>
+                <p>
+                  I also design, build and manage AI agents for my own practice and the project teams I work with. They handle routine analysis, drafting and coordination, so people can focus on judgement calls and client outcomes.
+                </p>
+              </StaggerItem>
             </StaggerChildren>
           </div>
 

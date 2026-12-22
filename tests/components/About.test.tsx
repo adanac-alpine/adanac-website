@@ -24,6 +24,11 @@ describe('About', () => {
     expect(matches.length).toBeGreaterThanOrEqual(1)
   })
 
+  it('mentions designing and managing AI agents', () => {
+    render(<About />)
+    expect(screen.getByText(/design, build and manage AI agents/i)).toBeInTheDocument()
+  })
+
   it('renders the headshot image', () => {
     render(<About />)
     const img = screen.getByAltText('Sergey Pochikovskiy')
