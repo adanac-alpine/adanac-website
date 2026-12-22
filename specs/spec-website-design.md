@@ -116,8 +116,8 @@ sit above the fold on a 13" laptop.
 **Layout:** Three platform cards
 
 - VeriChannel Migration
-- Backbase Delivery
-- Salesforce Implementation
+- Backbase Business Analysis
+- Salesforce Financial Services Cloud
 
 ---
 
@@ -150,7 +150,7 @@ Two rows of tool logos scrolling in opposite directions.
 
 **Layout:** 4-card grid
 
-- Multi-Vendor Governance, Hands-On Delivery, Coaching & Team Building, Bilingual
+- Multi-Vendor Governance, Hands-On Involvement, Coaching & Team Building, Bilingual
 
 ---
 

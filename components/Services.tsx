@@ -9,7 +9,7 @@ const SERVICES_DATA = [
   {
     title: 'VeriChannel Migration',
     description:
-      'Migrating digital banking from legacy platforms to VeriPark VeriChannel — scope classification, phased delivery, and production cutover for credit unions.',
+      'Helping credit unions move from legacy platforms to VeriPark VeriChannel — requirements, scope classification, vendor coordination, and go-live preparation.',
     capabilities: [
       'Migration scope classification (Phase 1 / Phase 2)',
       'Requirements validation & FRD review',
@@ -17,6 +17,7 @@ const SERVICES_DATA = [
       'Post-launch stabilization support',
       'Legacy platform deconversion planning',
       'Multi-vendor RAID management & escalation',
+      'Schedule & estimate coordination with the project team',
       'Weekly status reporting & PMO alignment',
     ],
     icon: (
@@ -24,27 +25,28 @@ const SERVICES_DATA = [
     ),
   },
   {
-    title: 'Backbase Delivery',
+    title: 'Backbase Business Analysis',
     description:
-      'Senior BA with deep Backbase platform expertise — requirements validation, UAT coordination, and stakeholder alignment for commercial banking digital channels.',
+      'Senior business analysis on Backbase projects, from pre-sales scoping to post-sales support, with a focus on commercial banking digital channels.',
     capabilities: [
       'Business & technical requirements gathering',
-      'Platform architecture and configuration',
-      'Core banking system integration',
+      'Scope identification and management',
+      'Pre-sales support',
+      'Post-sales support',
+      'Advice on platform configuration',
       'UAT coordination and testing',
-      'Go-live support and post-launch optimization',
     ],
     icon: (
       <Image src="/logos/backbase.jpg" alt="Backbase logo" width={40} height={40} className="object-contain" />
     ),
   },
   {
-    title: 'Salesforce Implementation',
+    title: 'Salesforce Financial Services Cloud',
     description:
-      'Salesforce Financial Services Cloud for credit unions — requirements coordination, stakeholder management, data quality frameworks, and case management automation. SF certified, currently delivering at multiple Canadian credit unions.',
+      'Business analysis and coordination for credit unions — requirements, stakeholder management, data quality, and case management. SF certified, currently working with multiple Canadian credit unions.',
     capabilities: [
-      'Financial Services Cloud configuration',
-      'Case management & workflow automation',
+      'Advice on Financial Services Cloud configuration',
+      'Requirements for case management & workflow automation',
       'Data quality frameworks & deduplication',
       'Requirements coordination & stakeholder management',
       'User training & adoption support',
@@ -69,7 +71,7 @@ export default function Services() {
               What I do
             </h2>
             <p className="text-dark-gray text-lg">
-              I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, keep scope and vendors coordinated, and support testing through to production cutover.
+              I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, help build schedules and estimates, and keep scope and vendors coordinated. I do this as part of the project team, from Discovery to go-live.
             </p>
           </div>
         </FadeIn>
@@ -105,7 +107,7 @@ export default function Services() {
 
                      <div className="pt-2">
                        <div className="text-xs font-bold text-navy uppercase tracking-wider mb-3">
-                         What I deliver
+                         What I help with
                        </div>
                        <ul className="space-y-2">
                          {service.capabilities.map((cap, capIdx) => (

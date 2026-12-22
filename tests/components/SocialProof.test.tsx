@@ -10,7 +10,7 @@ describe('SocialProof', () => {
 
   it('renders the section heading', () => {
     render(<SocialProof />)
-    expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent(/where i've delivered/i)
+    expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent(/where i've worked/i)
   })
 
   it('shows all six engagements without tabs', () => {

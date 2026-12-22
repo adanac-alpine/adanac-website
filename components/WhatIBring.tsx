@@ -13,13 +13,13 @@ export default function WhatIBring() {
       icon: <Handshake className="w-6 h-6" strokeWidth={1.5} />,
     },
     {
-      title: 'Hands-On Delivery',
-      description: "I don't just advise from the sidelines. I configure, I test, I sit in the room with your team during UAT. Delivery, not decks.",
+      title: 'Hands-On Involvement',
+      description: "I don't just advise from the sidelines. I write requirements, help plan the work, advise on configuration, test, and sit in the room with your team during UAT.",
       icon: <Wrench className="w-6 h-6" strokeWidth={1.5} />,
     },
     {
       title: 'Coaching & Team Building',
-      description: "I've worked closely with and coached high-performing delivery teams. I help your team build internal capability, not dependency.",
+      description: "I've worked closely with and coached high-performing project teams. I help your team build internal capability, not dependency.",
       icon: <GraduationCap className="w-6 h-6" strokeWidth={1.5} />,
     },
     {

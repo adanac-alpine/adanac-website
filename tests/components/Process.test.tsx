@@ -36,7 +36,7 @@ describe('Process', () => {
   it('renders step descriptions', () => {
     render(<Process />)
     expect(screen.getByText(/learn your business/i)).toBeInTheDocument()
-    expect(screen.getByText(/hands-on delivery/i)).toBeInTheDocument()
+    expect(screen.getByText(/configuration advice/i)).toBeInTheDocument()
     expect(screen.getByText(/testing, training/i)).toBeInTheDocument()
   })
 
