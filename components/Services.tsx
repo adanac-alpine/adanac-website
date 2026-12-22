@@ -69,7 +69,7 @@ export default function Services() {
               What I do
             </h2>
             <p className="text-dark-gray text-lg">
-              I help credit unions and banks migrate to modern digital banking platforms — managing the governance, scope, and vendor coordination that determines whether a project lands on time or derails. From Discovery through production cutover, I own the delivery.
+              I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, keep scope and vendors coordinated, and support testing through to production cutover.
             </p>
           </div>
         </FadeIn>

@@ -36,7 +36,7 @@ The voice stays the same for both. What changes is the depth of jargon: platform
 | **Confident**: states experience and outcomes plainly | Arrogant, boastful, or full of superlatives ("world-class", "leading") |
 | **Direct and concise**: short sentences, active verbs | Padded, hedging, or corporate-passive |
 | **Concrete**: platforms, phases, numbers, deliverables | Vague promises ("drive synergies", "unlock value") |
-| **Personal and accountable**: "I own the delivery." | A faceless firm ("our team of experts") |
+| **Personal and accountable**: "I stay involved until the platform is running smoothly." | A faceless firm ("our team of experts") |
 | **Honest about limits**: conservative estimates, "you review and send" | Hype, especially about AI |
 | **Capability-building**: "internal capability, not dependency" | Creating lock-in or permanent reliance on the consultant |
 | **Discreet**: clients described by type and size, never named | Name-dropping clients or confidential engagements |
@@ -44,7 +44,7 @@ The voice stays the same for both. What changes is the depth of jargon: platform
 ### Voice Attributes Detail
 
 **1. Hands-on practitioner** *(High: 4 sources)*
-Every claim points to doing the work. Evidence: WhatIBring ("Delivery, not decks"), Process ("not just an advisor pointing at slides"), Services ("I own the delivery"), LinkedIn spec ("practitioner, direct, no fluff").
+Every claim points to doing the work. Evidence: WhatIBring ("Delivery, not decks"), Process ("not just an advisor pointing at slides"), LinkedIn spec ("practitioner, direct, no fluff").
 
 **2. Confident, not arrogant** *(High: 3 sources, explicit)*
 Stated in the content brief, the brand identity spec and the guidelines README. The copy shows it by stating facts ("15+ years in financial services") and never self-praising.
@@ -69,7 +69,7 @@ A senior delivery lead you would trust in a steering committee and also want nex
 ## Messaging Framework
 
 ### Primary Value Proposition
-**FI practice:** *I help credit unions and banks migrate to modern digital banking platforms. I manage the governance, scope and vendor coordination that decide whether a project lands on time or derails. From Discovery through production cutover, I own the delivery.*
+**FI practice:** *I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, keep scope and vendors coordinated, and support testing through to production cutover.*
 
 **SMB practice:** *I set up an AI assistant on your email, calendar and files and train you to use it. Fixed prices, your own accounts.*
 
@@ -134,6 +134,7 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 - The name of any current or former client in public copy (AGENTS.md rule 5)
 - Client names in any outreach
 - Fabricated metrics, testimonials or anecdotes
+- Claims of owning or leading delivery across projects, or "on time, on budget". Most banking roles were senior business analyst (decided 2026-12-22)
 
 ---
 
@@ -181,7 +182,7 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 
 *Why:* first person, three concrete verbs, short sentences, a memorable closing contrast.
 
-> "I help credit unions and banks migrate to modern digital banking platforms, managing the governance, scope, and vendor coordination that determines whether a project lands on time or derails. From Discovery through production cutover, I own the delivery." (Services)
+> "I help credit unions and banks migrate to modern digital banking platforms. As a senior business analyst, I turn business needs into clear requirements, keep scope and vendors coordinated, and support testing through to production cutover." (Services)
 
 *Why:* names the audience, the hard part, and the accountability.
 
