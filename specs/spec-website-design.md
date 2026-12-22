@@ -113,7 +113,8 @@ sit above the fold on a 13" laptop.
 
 ### 3. Services
 
-**Layout:** Three platform cards
+**Layout:** Three platform cards. On phones (<768px) each card shows only its icon and heading, and opens on tap
+(`components/PhoneFold.tsx`); from 768px up everything is visible.
 
 - VeriChannel Migration
 - Backbase Business Analysis
@@ -148,7 +149,7 @@ Two rows of tool logos scrolling in opposite directions.
 
 ### 7. WhatIBring
 
-**Layout:** 4-card grid
+**Layout:** 4-card grid. Folds on phones like Services.
 
 - Multi-Vendor Governance, Hands-On Involvement, Coaching & Team Building, Bilingual
 
@@ -163,6 +164,8 @@ Backbase, VeriPark, JUDI.AI, Salesforce, Azure, Fiserv, Central 1, Azure DevOps
 ---
 
 ### 9. Scoutloop
+
+Sits above Contact, so the page ends with the form.
 
 **Layout:** Full-width section with green accent
 
@@ -201,9 +204,9 @@ Personal project showcase with tech stack logos.
 
 ### SEO
 
-- Meta title: "Adanac Alpine Advisory — Digital Banking Platform Delivery"
+- Meta title: "Adanac Alpine Advisory — Digital Banking Business Analysis & Consulting"
 - Meta description and canonical addresses: set per page; base address `lib/site.ts` (www)
-- Open Graph images: `og-image-v3.png` (home), `og-ai-savings.png` (/ai-savings)
+- Open Graph images: `og-image-v4.png` (home), `og-ai-savings.png` (/ai-savings)
 - Sitemap.xml
 - Robots.txt
 

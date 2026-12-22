@@ -9,6 +9,7 @@ import {
   LandingHeader,
   LandingHero,
   PlateSection,
+  TestimonialSection,
 } from '../../components/AiSavingsSections'
 import Contact from '../../components/Contact'
 import Footer from '../../components/Footer'
@@ -55,6 +56,15 @@ describe('AI savings landing sections', () => {
   it('lists three how-it-works steps', () => {
     render(<HowItWorksSection />)
     expect(within(screen.getByRole('list')).getAllByRole('listitem')).toHaveLength(3)
+  })
+
+  it('shows the client quote with first name only and the hours as their estimate', () => {
+    render(<TestimonialSection />)
+    const figure = screen.getByRole('figure')
+    expect(within(figure).getByText(/reports and walkthroughs used to take me/i)).toBeInTheDocument()
+    expect(figure.querySelector('figcaption')).toHaveTextContent(/^Shawn, Construction$/)
+    expect(figure).toHaveTextContent(/6–10\s*hours saved a week/)
+    expect(figure).toHaveTextContent(/own estimate/i)
   })
 
   it('introduces the consultant and links to the full bio', () => {

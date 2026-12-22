@@ -218,7 +218,7 @@ Set against large SIs and generic "IT consultants": a single senior owner who st
 
 1. **"I" vs "we"** → **"I" everywhere.** "We" only in the inclusive you-and-me sense and in legal pages (Privacy, Terms). The stray "We look at your week" on `/ai-savings` is fixed.
 2. **Years of experience** → **"15+ years"** (career started 2010). The site, the content brief and the Operations brand spec now match.
-3. **Primary tagline** → headline: **"Launch your digital banking platform."** Core message: **"Bridging the gap between digital strategy and platform execution."** Page title: **"Adanac Alpine Advisory — Digital Banking Platform Delivery"** ("Digital enablement…" is retired). The footer keeps **"Elevated Technology Consulting — British Columbia"** by choice.
+3. **Primary tagline** → headline: **"Launch your digital banking platform."** Core message: **"Bridging the gap between digital strategy and platform execution."** Page title: **"Adanac Alpine Advisory — Digital Banking Business Analysis & Consulting"** ("Digital enablement…" is retired). The footer keeps **"Elevated Technology Consulting — British Columbia"** by choice.
 4. **Company promotion on LinkedIn** → **No.** No promotional Adanac Alpine content on LinkedIn.
 5. **SMB AI offer** → **one brand.** It stays under Adanac Alpine with the same voice and the plain-language rule for SMB readers.
 6. **Contact address** → `hello@` on public pages, the personal address in 1:1 messages.

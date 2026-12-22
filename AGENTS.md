@@ -36,7 +36,7 @@ Single-page landing page for Adanac Alpine Advisory Inc. — fintech digital tra
 4. **End every task with a summary:**
    - **What shipped** — concise bullets of changes
    - **Next steps** — what the user must do (if anything)
-5. **Anonymize client names.** Never name any current or former client in copy or in this repo.
+5. **Anonymize client names.** Never name any current or former client in copy or in this repo, except a first name in a testimonial the client approved in writing.
 6. **This file is locked.** Do not modify without explicit approval. Add detail to `specs/` instead.
 
 ---

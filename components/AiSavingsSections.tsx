@@ -334,6 +334,45 @@ export function HowItWorksSection() {
   )
 }
 
+/* ---------- Client quote ---------- */
+
+// Published with the client's written OK. Don't reword it without asking them again.
+const TESTIMONIAL = {
+  quote:
+    "Reports and walkthroughs used to take me a lot of manual time. With Claude and Granola, I get them done faster and they look more professional. Sergey set it up and showed me how to use it on my own work. My client is very happy with how I'm handling the project, and now encourages others on the team to use AI.",
+  name: 'Shawn',
+  field: 'Construction',
+  hoursSaved: '6–10',
+}
+
+export function TestimonialSection() {
+  const { quote, name, field, hoursSaved } = TESTIMONIAL
+  return (
+    <section id="testimonial" aria-label="Client feedback" className="bg-white pb-24">
+      <div className="container mx-auto px-6 md:px-12">
+        <FadeIn>
+          <figure className="grid gap-8 rounded-2xl bg-navy p-7 text-white sm:p-10 lg:grid-cols-[minmax(0,2.4fr)_minmax(0,1fr)] lg:items-center lg:gap-12">
+            <div>
+              <Eyebrow onDark>From a client</Eyebrow>
+              <blockquote className="mt-4 text-lg font-medium leading-relaxed sm:text-xl">
+                <p>&ldquo;{quote}&rdquo;</p>
+              </blockquote>
+              <figcaption className="mt-6 text-sm text-white/75">
+                <span className="font-bold text-white">{name}</span>, {field}
+              </figcaption>
+            </div>
+            <div className="border-t border-white/10 pt-6 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+              <div className="text-5xl font-extrabold tracking-tight tabular-nums">{hoursSaved}</div>
+              <p className="mt-2 text-base font-semibold">hours saved a week</p>
+              <p className="mt-1 text-sm text-white/75">{name}&apos;s own estimate. Your results will differ.</p>
+            </div>
+          </figure>
+        </FadeIn>
+      </div>
+    </section>
+  )
+}
+
 /* ---------- Who you'll work with ---------- */
 
 export function AboutBlock() {

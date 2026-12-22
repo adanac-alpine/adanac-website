@@ -40,14 +40,16 @@ reports). Visitors see a conservative, explained estimate of time saved and what
 4. **Calculator** (`#calculator`): the accordion calculator below.
 5. **How it works**: free call → setup on your accounts (1–5 days, ~2 h a day of the client's time) → training &
    tune-ups.
-6. **Who you'll work with** (`AboutBlock`): headshot, two lines, "More about me →" `/#about`.
-7. **FAQ**: native `<details>` items (data safety, setup time, remote/on-site, guarantee, which AI, technical
+6. **Client quote** (`TestimonialSection`): one real quote, first name and field only, with the client's own estimate of
+   hours saved. Published with written consent; don't reword it without asking the client again.
+7. **Who you'll work with** (`AboutBlock`): headshot, two lines, "More about me →" `/#about`.
+8. **FAQ**: native `<details>` items (data safety, setup time, remote/on-site, guarantee, which AI, technical
    skill, Microsoft 365, running costs, GST/people, calculator accuracy with source links).
-8. **Contact form** (`components/Contact.tsx` with page-specific props: calendar link "Pick a time now" above the
+9. **Contact form** (`components/Contact.tsx` with page-specific props: calendar link "Pick a time now" above the
    form, submit "Request my free call", reply "within one business day"), then the site footer. Footer section
    links fall back to `/#section` when the section isn't on the current page.
 
-Packages are shown only inside the calculator (no separate pricing section). No testimonials until real ones exist.
+Packages are shown only inside the calculator (no separate pricing section). Testimonials must be real and approved in writing.
 
 Owner commitments stated on the page: BC, remote; on-site in Squamish. Guarantee: if it isn't saving time 30 days
 after setup, one extra tune-up session free (client must have done the learning sessions; no refunds). The owner
@@ -96,7 +98,7 @@ tool; Claude Pro ≈ $28), 46 working weeks.
 - The results card shows the hours saved; the per-task working (hours × % = saved) sits behind a
   collapsed "How is this calculated?" toggle. A plain-language example follows the money table; billing examples
   add "if you have the work to fill it".
-- Phones (<1024px): a sticky "≈ X h/week back · See results ↓" bar shows while a step is open. "See my results"
+- Phones (<1024px): a sticky "≈ X h/week back · See results ↓" bar shows while step 2 or 3 is open (not step 1, where it covered the fields). "See my results"
   scrolls to the results after step 3 has collapsed (scrolling before the collapse overshoots).
 
 ## Call to action
@@ -112,4 +114,4 @@ an earlier pre-fill, but never text the visitor typed. Nothing is stored or put 
 - [x] Package prices and names set (Nov 2026).
 - [x] Link the page from the landing page — nav item + Services card (approved Dec 2026).
 - [x] Remove `noindex` and add to `app/sitemap.ts` (Dec 2026; prices kept as listed).
-- [ ] Add a real testimonial once the first client is set up (owner to collect).
+- [x] Add a real testimonial (Dec 2026).

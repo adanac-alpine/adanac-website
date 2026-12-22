@@ -150,10 +150,12 @@ describe('AiSavingsCalculator', () => {
     expect(screen.queryByText(/Net gain, first year/)).not.toBeInTheDocument()
   })
 
-  it('shows a jump-to-results bar while steps are open', () => {
+  it('shows a jump-to-results bar from step 2, and not when every step is closed', () => {
     render(<AiSavingsCalculator />)
+    expect(screen.queryByRole('button', { name: /see results/i })).not.toBeInTheDocument()
+    openStep(/your week now/i)
     expect(screen.getByRole('button', { name: /see results/i })).toHaveTextContent('4.9 h/week')
-    fireEvent.click(screen.getByRole('button', { name: /your business/i }))
+    openStep(/your week now/i)
     expect(screen.queryByRole('button', { name: /see results/i })).not.toBeInTheDocument()
   })
 

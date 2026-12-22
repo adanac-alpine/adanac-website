@@ -10,7 +10,7 @@ const inter = Inter({
   weight: ['300', '400', '500', '600', '700', '800'],
 })
 
-const title = 'Adanac Alpine Advisory — Digital Banking Platform Delivery'
+const title = 'Adanac Alpine Advisory — Digital Banking Business Analysis & Consulting'
 const description =
   'I help credit unions, banks and FinTechs launch digital banking platforms on VeriPark, Backbase and Salesforce, hands-on from Discovery to production.'
 
@@ -30,10 +30,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/og-image-v3.png',
+        url: '/og-image-v4.png',
         width: 1200,
         height: 630,
-        alt: 'Adanac Alpine Advisory — Digital Banking Platform Delivery',
+        alt: 'Adanac Alpine Advisory — Digital Banking Business Analysis & Consulting',
       },
     ],
   },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title,
     description,
-    images: ['/og-image-v3.png'],
+    images: ['/og-image-v4.png'],
   },
   robots: {
     index: true,
