@@ -1,4 +1,6 @@
-See [AGENTS.md](./AGENTS.md) — it is the authoritative guide for all work on this project.
+@AGENTS.md
+
+AGENTS.md, loaded above, is the authoritative guide for all work on this project. The rules below add to it.
 
 ---
 
@@ -19,8 +21,9 @@ See [AGENTS.md](./AGENTS.md) — it is the authoritative guide for all work on t
 3. **AGENTS.md is locked.** Do not modify it without explicit permission. Add detail to `specs/`
    instead. Keep AGENTS.md lean (~50 lines) as an entry point only.
 
-4. **Plan before implementing.** For any structural change, new dependency, or spec-level decision:
-   present the approach and wait for approval before writing code.
+4. **Plan before implementing.** Before adding or reordering page sections, adding a dependency, or
+   changing a decision recorded in `specs/`, present the approach and wait for approval: these change
+   the public site or what it depends on. Fixes inside an existing section can go ahead on a branch.
 
 ---
 
