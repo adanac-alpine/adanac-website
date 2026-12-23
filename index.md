@@ -6,7 +6,7 @@ Website design, content, and development documentation.
 
 ## Business Cases
 
-* [Website Design Spec](spec-website-design.md) — Landing page website spec for Adanac Alpine Advisory — Next.js + Vercel, ready for Jules to build.
+* [Website Design Spec](specs/spec-website-design.md) — Landing page website spec for Adanac Alpine Advisory — Next.js + Vercel, ready for Jules to build.
 
 ## Working Notes
 
