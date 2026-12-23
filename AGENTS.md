@@ -33,7 +33,7 @@ Marketing website for Adanac Alpine Advisory Inc. — fintech digital transforma
    `context-*` files are authoritative on decisions and constraints. If one disagrees with the code on
    a fact (sections, versions, counts), don't change the site to match it: tell the user and propose a
    correction to the file.
-2. **Test before commit.** Run `npm run test -- --run` and `npm run build` before every commit.
+2. **Test before commit.** Run `npm run test -- --run`, `npm run build` and `npm run lint` before every commit.
 3. **Push a branch and open a PR.** Branches get a Vercel preview; merging to `main` deploys to production. Use `vercel --prod --yes` only for urgent hotfixes.
 4. **End every task with a summary:**
    - **What shipped** — concise bullets of changes

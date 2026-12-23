@@ -19,7 +19,7 @@
 
 ## Pre-Commit Checklist
 
-1. `npm run test -- —run` — all tests pass
+1. `npm run test -- --run` — all tests pass
 2. `npm run build` — build succeeds
 3. `npm run lint` — no lint errors
 
@@ -27,7 +27,7 @@
 
 ## Deploy
 
-Push to GitHub — Vercel auto-deploys. Use CLI only for urgent hotfixes:
+Open a PR — branches get a Vercel preview, and merging to `main` deploys to production. Use CLI only for urgent hotfixes:
 
 ```bash
 npm run build && vercel --prod --yes
