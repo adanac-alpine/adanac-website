@@ -17,7 +17,7 @@
 - [x] Register domain `adanacalpine.ca` on Porkbun (~$12/yr)
 - [x] Connect domain to Vercel + SSL (www subdomain active)
 - [x] Set up Google Workspace (`sergey@adanacalpine.ca`)
-- [ ] Create LinkedIn Corporate Page
+- [x] Create LinkedIn Corporate Page
 
 ### Medium Priority
 - [x] Set up UptimeRobot free tier monitoring (manual — API 403, create at uptimerobot.com)
