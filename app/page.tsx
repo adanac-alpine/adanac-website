@@ -1,3 +1,4 @@
+import JsonLd from '@/components/JsonLd'
 import Navigation from '@/components/Navigation'
 import Hero from '@/components/Hero'
 import About from '@/components/About'
@@ -10,10 +11,12 @@ import Scoutloop from '@/components/Scoutloop'
 
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
+import { homeStructuredData } from '@/lib/structuredData'
 
 export default function Home() {
   return (
     <div className="relative min-h-screen bg-white">
+      <JsonLd data={homeStructuredData} />
       <Navigation />
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
         <Hero />

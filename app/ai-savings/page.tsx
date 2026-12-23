@@ -7,11 +7,14 @@ import {
   HowItWorksSection,
   LandingHeader,
   LandingHero,
+  PackagesSection,
   PlateSection,
   TestimonialSection,
 } from '@/components/AiSavingsSections'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
+import JsonLd from '@/components/JsonLd'
+import { aiSetupStructuredData } from '@/lib/structuredData'
 
 const title = 'AI Assistant Setup for Small Business in BC — Adanac Alpine Advisory'
 const description =
@@ -42,6 +45,7 @@ export const metadata: Metadata = {
 export default function AiSavingsPage() {
   return (
     <div className="relative min-h-screen bg-white">
+      <JsonLd data={aiSetupStructuredData} />
       <LandingHeader />
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
         <LandingHero />
@@ -50,6 +54,7 @@ export default function AiSavingsPage() {
           <AiSavingsCalculator />
         </CalculatorSection>
         <HowItWorksSection />
+        <PackagesSection />
         <TestimonialSection />
         <AboutBlock />
         <FaqSection />
