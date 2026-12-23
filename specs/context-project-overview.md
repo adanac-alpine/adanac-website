@@ -3,7 +3,7 @@ type: Context
 title: Project Overview
 description: Authoritative overview of Adanac Alpine Advisory website — tech stack, architecture, deployment, and constraints.
 tags: [overview, context, project, tech-stack]
-timestamp: "2026-10-30T00:00:00Z"
+timestamp: "2026-12-22T00:00:00Z"
 ---
 
 # Project Overview
@@ -14,11 +14,12 @@ timestamp: "2026-10-30T00:00:00Z"
 
 ## Project Snapshot
 
-Single-page landing page for Adanac Alpine Advisory Inc. — a solo IT consulting practice specializing in fintech digital transformation. Modern, clean, professional. Built with Next.js + Vercel.
+Marketing website for Adanac Alpine Advisory Inc. — a solo IT consulting practice specializing in fintech digital transformation. Modern, clean, professional. Built with Next.js + Vercel.
 
-- **Frontend:** https://website-nu-one-11.vercel.app (Next.js → Vercel)
+- **Pages:** `/` (one-page home page), `/ai-savings` ([AI Time Savings Calculator](spec-ai-savings-calculator.md)), `/privacy`, `/terms`
+- **Live site:** https://www.adanacalpine.ca (adanacalpine.ca redirects here; set in `lib/site.ts`)
+- **Vercel address:** https://website-nu-one-11.vercel.app
 - **Repo:** github.com/adanac-alpine/adanac-website
-- **Domain:** adanacalpine.ca (registered, DNS configured)
 
 ---
 
@@ -48,26 +49,29 @@ The single source of truth for versions — AGENTS.md and other docs stay versio
 ```
 components/
 ├── brand/              # Brand system (AdanacMark, AdanacWordmark, TrianglePattern)
-├── animation/          # Shared animation primitives (FadeIn, StaggerChildren)
+├── animation/          # Shared animation primitives (FadeIn, StaggerChildren, StaggerItem) + MotionProvider
 ├── Hero.tsx            # Full-viewport hero with CTA
 ├── About.tsx           # Bio + credentials grid
 ├── Services.tsx        # 3 platform service cards
-├── SocialProof.tsx     # Tabbed project showcase (VeriPark/Backbase/Salesforce)
+├── SocialProof.tsx     # Grid of all engagements (VeriPark/Backbase/Salesforce), no tabs
 ├── Process.tsx         # 3-step delivery process
 ├── ToolsWorkflow.tsx   # Marquee tool logos
 ├── WhatIBring.tsx      # Value props grid
 ├── Scoutloop.tsx       # Personal project showcase
-├── TechStack.tsx       # Platform brand logos grid
+├── TechStack.tsx       # Platform brand logos grid — not shown on any page
 ├── Contact.tsx         # Formspree contact form
 ├── Navigation.tsx      # Fixed nav with scroll-reveal lockup
-└── Footer.tsx          # Full-screen footer
+├── Footer.tsx          # Full-screen footer
+├── PhoneFold.tsx       # Tap-to-open cards on phones (Services, WhatIBring)
+├── AiSavingsSections.tsx    # /ai-savings page sections
+└── AiSavingsCalculator.tsx  # /ai-savings calculator
 ```
 
-### Page Section Order
+### Home Page Section Order
 
 ```
 Hero → About → Services → SocialProof → Process → ToolsWorkflow →
-WhatIBring → TechStack → Scoutloop → Contact → Footer
+WhatIBring → Scoutloop → Contact → Footer
 ```
 
 ### Brand System
@@ -91,9 +95,8 @@ WhatIBring → TechStack → Scoutloop → Contact → Footer
 ## Testing
 
 - **Framework:** Vitest + React Testing Library
-- **Location:** `tests/components/`
-- **Count:** 66 tests across 11 files
-- **Command:** `npm run test -- --run`
+- **Location:** `tests/components/` for components; `tests/` for page-level checks (section order, metadata, security headers)
+- **Command:** `npm run test -- --run` (prints the current count)
 
 ---
 

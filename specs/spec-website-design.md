@@ -7,14 +7,14 @@ Test_Suite: [tests/components/]
 Status: Final (Jul 2026)
 resource: https://website-nu-one-11.vercel.app
 tags: [website, design, landing-page, nextjs, vercel]
-timestamp: "2026-07-14T00:00:00Z"
+timestamp: "2026-12-22T00:00:00Z"
 ---
 
 # Website Design Spec
 
 ## Executive Summary
 
-Single-page landing page for Adanac Alpine Advisory Inc. — a solo IT consulting practice specializing in fintech digital transformation. Modern, clean, professional. Built with Next.js + Vercel.
+One-page home page for Adanac Alpine Advisory Inc. — a solo IT consulting practice specializing in fintech digital transformation. Modern, clean, professional. Built with Next.js + Vercel. The separate `/ai-savings` page has [its own spec](spec-ai-savings-calculator.md).
 
 ---
 
@@ -23,10 +23,10 @@ Single-page landing page for Adanac Alpine Advisory Inc. — a solo IT consultin
 | Field | Value |
 |-------|-------|
 | Domain | `adanacalpine.ca` (registered, DNS configured) |
-| Tech Stack | Next.js 15 (App Router) + Tailwind CSS v4 |
+| Tech Stack | Next.js (App Router) + Tailwind CSS — versions in the [project overview](context-project-overview.md) |
 | Hosting | Vercel (free tier) |
 | Analytics | Vercel Analytics |
-| Type | Single-page scroll (11 sections) |
+| Type | Single-page scroll (10 sections) |
 | Vercel Project | `adanac-website` |
 | Production URL | https://www.adanacalpine.ca |
 
@@ -68,10 +68,10 @@ Light, clean, modern — similar to Aequilibrium's approachability with Modes' p
 
 ## Navigation
 
-**Fixed top nav** with smooth scroll to sections:
+**Fixed top nav** with smooth scroll to sections (AI for Small Business opens `/ai-savings`):
 
 ```
-[Logo/Name]    About    Services    Tools    Contact
+[Logo/Name]    About    Services    How I Work    AI for Small Business    Contact
 ```
 
 - Sticky on scroll
@@ -103,11 +103,11 @@ sit above the fold on a 13" laptop.
 **Layout:** Two-column on desktop, stacked on mobile
 
 **Content:**
-- **Headshot:** Professional photo in credentials card
+- **Headshot:** Professional photo above the name and bio
 - **Name:** Sergey Pochikovskiy (introduced in first line of copy)
-- **LinkedIn:** Icon + link in credentials card
-- **Bio:** 16 years in financial services
-- **Credentials:** Education, Certifications, Teaching & Community
+- **LinkedIn:** Icon + link under the name
+- **Bio:** 15+ years in financial services
+- **Credentials card:** Education, Certifications, Teaching & Community
 
 ---
 
@@ -155,15 +155,7 @@ Two rows of tool logos scrolling in opposite directions.
 
 ---
 
-### 8. TechStack
-
-**Layout:** Grid of platform brand logos
-
-Backbase, VeriPark, JUDI.AI, Salesforce, Azure, Fiserv, Central 1, Azure DevOps
-
----
-
-### 9. Scoutloop
+### 8. Scoutloop
 
 Sits above Contact, so the page ends with the form.
 
@@ -173,7 +165,7 @@ Personal project showcase with tech stack logos.
 
 ---
 
-### 10. Contact
+### 9. Contact
 
 **Layout:** Centered form (Formspree)
 
@@ -182,7 +174,7 @@ Personal project showcase with tech stack logos.
 
 ---
 
-### 11. Footer
+### 10. Footer
 
 **Layout:** Full-screen navy background (min-h-screen mobile, min-h-[60vh] desktop)
 
@@ -243,6 +235,7 @@ Personal project showcase with tech stack logos.
 ## See Also
 
 - [Project Overview](context-project-overview.md) — tech stack and deployment details
+- [AI Time Savings Calculator](spec-ai-savings-calculator.md) — the separate `/ai-savings` page
 
 ---
 
@@ -256,11 +249,11 @@ Personal project showcase with tech stack logos.
 | Hero | ✅ Done | With CTA + Learn more |
 | About Me | ✅ Done | Name, headshot, LinkedIn, bio + credentials grid |
 | Services | ✅ Done | 3 platform cards |
-| SocialProof | ✅ Done | Tabbed project showcase |
+| SocialProof | ✅ Done | Grid of all engagements |
 | Process | ✅ Done | 3-step flow |
 | ToolsWorkflow | ✅ Done | Marquee logos |
 | WhatIBring | ✅ Done | 4-card grid |
-| TechStack | ✅ Done | Platform brand logos |
+| TechStack | ❌ Deprecated | Not shown on any page; `components/TechStack.tsx` is kept |
 | Scoutloop | ✅ Done | Personal project |
 | Contact | ✅ Done | Formspree form |
 | Footer | ✅ Done | Full-screen navy |
