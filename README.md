@@ -4,14 +4,14 @@ title: Website Overview
 description: Website content, assets, and design spec for Adanac Alpine Advisory landing page build.
 Category: Operations
 Decision_Status: N/A
-Status: Active (Jul 2026)
+Status: Active (Dec 2026)
 tags: [website, content, assets, design]
-timestamp: "2026-07-13T00:00:00Z"
+timestamp: "2026-12-22T00:00:00Z"
 ---
 
 # Adanac Alpine Advisory Website
 
-Landing page for Adanac Alpine Advisory (`adanacalpine.ca`). Next.js 14 + Tailwind CSS, deployed to Vercel.
+Marketing website for Adanac Alpine Advisory: https://www.adanacalpine.ca. Next.js + Tailwind CSS, deployed to Vercel. Current versions are in the [project overview](specs/context-project-overview.md).
 
 ## Quick Start
 
@@ -32,15 +32,14 @@ npm run dev        # localhost:3000
 
 ## Testing
 
-Vitest + React Testing Library. Tests live in `tests/components/`.
+Vitest + React Testing Library. Component tests live in `tests/components/`; page-level checks live in `tests/`.
 
 ```bash
 npm test           # single run
 npm run test:watch # watch mode
 ```
 
-**Coverage:** Scoutloop, Hero, About, Contact, Services, Footer, Navigation.
-Remaining components (SocialProof, Process, TechStack, ToolsWorkflow, WhatIBring) — add tests as design stabilises.
+**Coverage:** every home page section, the `/ai-savings` page and calculator, page metadata and security headers.
 
 ## CI/CD
 
@@ -54,19 +53,14 @@ Production deploys are handled by the native Vercel-GitHub integration (project 
 ├── app/                    # Next.js app router
 │   ├── page.tsx            # Home page (all sections)
 │   ├── layout.tsx          # Root layout
+│   ├── ai-savings/         # AI time savings calculator page
 │   ├── privacy/            # Privacy policy
 │   └── terms/              # Terms of service
-├── components/             # React components
-│   ├── brand/              # Adanac logo/wordmark SVGs
-│   ├── animation/          # FadeIn, StaggerChildren
-│   ├── Hero.tsx            # Landing hero
-│   ├── About.tsx           # Bio + credentials
-│   ├── Services.tsx        # Backbase & VeriPark
-│   ├── Scoutloop.tsx       # Personal project showcase
-│   ├── Contact.tsx         # Form + contact info
-│   └── Footer.tsx          # Site footer
-├── tests/                  # Test suite
-│   └── components/         # Component tests (Vitest)
+├── components/             # React components (full list in the project overview)
+├── lib/                    # Site address, calculator data and maths
+├── specs/                  # Specs and project documentation
+├── tests/                  # Test suite (Vitest)
+│   └── components/         # Component tests
 ├── public/                 # Static assets
 ├── vitest.config.ts        # Test config
 └── tailwind.config.js      # Theme (navy, glacier, forest)
@@ -76,13 +70,8 @@ Production deploys are handled by the native Vercel-GitHub integration (project 
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [Design Spec](spec-website-design.md) | Technical spec — design, sections, deployment | Draft |
+| [Project Overview](specs/context-project-overview.md) | Tech stack, architecture, deployment, constraints | Authoritative |
+| [Design Spec](specs/spec-website-design.md) | Home page design, sections, technical requirements | Final |
 | [Content Brief](content-brief.md) | All copy, bios, and descriptions for the build | Draft |
 
-## Related Specs
-
-| Spec | Location | Description |
-|------|----------|-------------|
-| Corporate Structure | `specs/spec-corporate-structure.md` | Domain, legal name, disclosure |
-| Incorporation Plan | `specs/spec-incorporation-plan.md` | Day 12 — website build task |
-| Project Overview | `specs/context-project-overview.md` | Business activities, goals |
+All specs are listed in the [spec index](specs/index.md).
