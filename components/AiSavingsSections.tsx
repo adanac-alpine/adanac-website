@@ -334,6 +334,57 @@ export function HowItWorksSection() {
   )
 }
 
+/* ---------- Packages ---------- */
+
+const dayCount = (d: number) => `${d} ${d === 1 ? 'day' : 'days'}`
+
+// The calculator shows the same packages, but only once step 3 is open. This list is always readable.
+export function PackagesSection() {
+  return (
+    <section id="packages" className="bg-white pb-24">
+      <div className="container mx-auto px-6 md:px-12">
+        <SectionHeading eyebrow="Packages" title="What's included and what it costs" />
+        <StaggerChildren stagger={0.1}>
+          <div role="list" className="grid gap-6 md:grid-cols-3">
+            {PACKAGES.map((p) => (
+              <StaggerItem key={p.id}>
+                <div
+                  role="listitem"
+                  className={`h-full rounded-2xl border bg-white p-7 ${p.badge ? 'border-navy' : 'border-light-gray'}`}
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h3 className="text-lg font-bold text-navy">{p.name}</h3>
+                    {p.badge && (
+                      <span className="rounded-md bg-forest-50 px-2 py-1 text-xs font-semibold text-forest">{p.badge}</span>
+                    )}
+                  </div>
+                  <p className="mt-3 text-3xl font-extrabold tracking-tight text-navy tabular-nums">
+                    {p.fromPrice && <span className="text-base font-medium text-medium-gray">from </span>}
+                    {money(p.price)}
+                  </p>
+                  <p className="mt-1 text-sm text-medium-gray">+ GST, one-time · set up in {dayCount(p.days)}</p>
+                  <ul className="mt-5 space-y-2 text-sm leading-relaxed text-dark-gray">
+                    {p.items.map((item) => (
+                      <li key={item} className="flex items-start gap-2">
+                        <Check size={16} strokeWidth={3} className="mt-1 flex-none text-forest" aria-hidden />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </StaggerItem>
+            ))}
+          </div>
+        </StaggerChildren>
+        <p className="mt-6 max-w-3xl text-sm text-dark-gray">
+          Prices are in CAD, before GST, and cover up to 3 people. Each extra person is {money(EXTRA_PERSON_PRICE)}. The AI
+          subscription is separate, and Microsoft 365 setups may cost a little more.
+        </p>
+      </div>
+    </section>
+  )
+}
+
 /* ---------- Client quote ---------- */
 
 // Published with the client's written OK. Don't reword it without asking them again.
@@ -406,8 +457,6 @@ export function AboutBlock() {
 }
 
 /* ---------- FAQ ---------- */
-
-const dayCount = (d: number) => `${d} ${d === 1 ? 'day' : 'days'}`
 
 export const FAQS: { q: string; a: React.ReactNode }[] = [
   {

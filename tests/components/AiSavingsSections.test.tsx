@@ -8,9 +8,11 @@ import {
   HowItWorksSection,
   LandingHeader,
   LandingHero,
+  PackagesSection,
   PlateSection,
   TestimonialSection,
 } from '../../components/AiSavingsSections'
+import { PACKAGES } from '../../lib/aiSavings'
 import Contact from '../../components/Contact'
 import Footer from '../../components/Footer'
 
@@ -56,6 +58,18 @@ describe('AI savings landing sections', () => {
   it('lists three how-it-works steps', () => {
     render(<HowItWorksSection />)
     expect(within(screen.getByRole('list')).getAllByRole('listitem')).toHaveLength(3)
+  })
+
+  it('shows every package with its price, setup time and contents without a click', () => {
+    render(<PackagesSection />)
+    for (const p of PACKAGES) {
+      const card = screen.getByRole('heading', { level: 3, name: p.name }).closest('[role="listitem"]')!
+      expect(card).toHaveTextContent(`$${p.price.toLocaleString('en-CA')}`)
+      expect(card).toHaveTextContent(p.days === 1 ? '1 day' : `${p.days} days`)
+      for (const item of p.items) expect(card).toHaveTextContent(item)
+    }
+    expect(screen.getByRole('heading', { name: 'Tailored' }).closest('[role="listitem"]')).toHaveTextContent(/from\s*\$3,800/)
+    expect(screen.getByText(/before GST/i)).toHaveTextContent(/up to 3 people/i)
   })
 
   it('shows the client quote with first name only and the hours as their estimate', () => {

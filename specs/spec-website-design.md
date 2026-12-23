@@ -199,8 +199,10 @@ Personal project showcase with tech stack logos.
 - Meta title: "Adanac Alpine Advisory — Digital Banking Business Analysis & Consulting"
 - Meta description and canonical addresses: set per page; base address `lib/site.ts` (www)
 - Open Graph images: `og-image-v4.png` (home), `og-ai-savings.png` (/ai-savings)
-- Sitemap.xml
+- Sitemap.xml (no change dates: a build-time date would be wrong)
 - Robots.txt
+- Structured data (schema.org JSON-LD): company and founder on home, service and package prices on /ai-savings. Built in `lib/structuredData.ts`; state only what the pages say
+- `/llms.txt`: plain-text summary for AI assistants, built in `app/llms.txt/route.ts`. Update it when services or pages change; prices update by themselves
 
 ### Responsive
 

@@ -9,7 +9,7 @@ Test_Suite: [tests/components/AiSavingsCalculator.test.tsx, tests/components/AiS
 Status: Live (Dec 2026) — indexed, in sitemap, linked from home nav and Services
 resource: https://adanacalpine.ca/ai-savings
 tags: [calculator, ai, lead-generation, pricing]
-timestamp: "2026-11-11T00:00:00Z"
+timestamp: "2026-12-22T00:00:00Z"
 ---
 
 # AI Time Savings Calculator
@@ -40,16 +40,18 @@ reports). Visitors see a conservative, explained estimate of time saved and what
 4. **Calculator** (`#calculator`): the accordion calculator below.
 5. **How it works**: free call → setup on your accounts (1–5 days, ~2 h a day of the client's time) → training &
    tune-ups.
-6. **Client quote** (`TestimonialSection`): one real quote, first name and field only, with the client's own estimate of
+6. **Packages** (`PackagesSection`, `#packages`): all three packages with price, setup time and contents, always visible.
+   Added Dec 2026 so search engines and AI assistants can read them; the calculator only shows them once step 3 is open.
+7. **Client quote** (`TestimonialSection`): one real quote, first name and field only, with the client's own estimate of
    hours saved. Published with written consent; don't reword it without asking the client again.
-7. **Who you'll work with** (`AboutBlock`): headshot, two lines, "More about me →" `/#about`.
-8. **FAQ**: native `<details>` items (data safety, setup time, remote/on-site, guarantee, which AI, technical
+8. **Who you'll work with** (`AboutBlock`): headshot, two lines, "More about me →" `/#about`.
+9. **FAQ**: native `<details>` items (data safety, setup time, remote/on-site, guarantee, which AI, technical
    skill, Microsoft 365, running costs, GST/people, calculator accuracy with source links).
-9. **Contact form** (`components/Contact.tsx` with page-specific props: calendar link "Pick a time now" above the
+10. **Contact form** (`components/Contact.tsx` with page-specific props: calendar link "Pick a time now" above the
    form, submit "Request my free call", reply "within one business day"), then the site footer. Footer section
    links fall back to `/#section` when the section isn't on the current page.
 
-Packages are shown only inside the calculator (no separate pricing section). Testimonials must be real and approved in writing.
+Packages appear in the calculator and in the Packages section, both from `PACKAGES` in `lib/aiSavings.ts`. Testimonials must be real and approved in writing.
 
 Owner commitments stated on the page: BC, remote; on-site in Squamish. Guarantee: if it isn't saving time 30 days
 after setup, one extra tune-up session free (client must have done the learning sessions; no refunds). The owner

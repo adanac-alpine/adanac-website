@@ -25,6 +25,10 @@ describe('search and link-preview metadata', () => {
     for (const { url } of sitemap()) expect(url).toMatch(/^https:\/\/www\.adanacalpine\.ca/)
   })
 
+  it('makes no claim about when pages changed, since a build-time date would be wrong', () => {
+    for (const page of sitemap()) expect(page).not.toHaveProperty('lastModified')
+  })
+
   it('gives /ai-savings its own link preview, with images that exist', () => {
     expect(aiSavings.openGraph?.title).toMatch(/AI Assistant Setup/)
     for (const m of [home, aiSavings]) {
