@@ -17,6 +17,7 @@ timestamp: "2026-12-22T00:00:00Z"
 Marketing website for Adanac Alpine Advisory Inc. — a solo IT consulting practice specializing in fintech digital transformation. Modern, clean, professional. Built with Next.js + Vercel.
 
 - **Pages:** `/` (one-page home page), `/ai-savings` ([AI Time Savings Calculator](spec-ai-savings-calculator.md)), `/privacy`, `/terms`
+- **For AI assistants:** `/llms.txt`, a plain-text summary of the site
 - **Live site:** https://www.adanacalpine.ca (adanacalpine.ca redirects here; set in `lib/site.ts`)
 - **Vercel address:** https://website-nu-one-11.vercel.app
 - **Repo:** github.com/adanac-alpine/adanac-website
@@ -64,7 +65,8 @@ components/
 ├── Footer.tsx          # Full-screen footer
 ├── PhoneFold.tsx       # Tap-to-open cards on phones (Services, WhatIBring)
 ├── AiSavingsSections.tsx    # /ai-savings page sections
-└── AiSavingsCalculator.tsx  # /ai-savings calculator
+├── AiSavingsCalculator.tsx  # /ai-savings calculator
+└── JsonLd.tsx          # Adds structured data to a page, invisible to visitors
 ```
 
 ### Home Page Section Order
@@ -73,6 +75,12 @@ components/
 Hero → About → Services → SocialProof → Process → ToolsWorkflow →
 WhatIBring → Scoutloop → Contact → Footer
 ```
+
+### Search Engines and AI Assistants
+
+- **Structured data** (schema.org): `lib/structuredData.ts`, added to `/` and `/ai-savings` by `components/JsonLd.tsx`. State only what the pages say, and never name a client.
+- **`/llms.txt`:** built in `app/llms.txt/route.ts`. Update it when services or pages change.
+- Package prices in both come from `lib/aiSavings.ts`, so they update by themselves.
 
 ### Brand System
 
@@ -95,7 +103,7 @@ WhatIBring → Scoutloop → Contact → Footer
 ## Testing
 
 - **Framework:** Vitest + React Testing Library
-- **Location:** `tests/components/` for components; `tests/` for page-level checks (section order, metadata, security headers)
+- **Location:** `tests/components/` for components; `tests/` for page-level checks (section order, metadata, structured data, `/llms.txt`, security headers)
 - **Command:** `npm run test -- --run` (prints the current count)
 
 ---
