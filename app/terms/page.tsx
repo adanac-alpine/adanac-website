@@ -44,14 +44,17 @@ export default function TermsOfService() {
             <ul className="list-disc pl-6 mt-2 space-y-1">
               <li>Use the website in any way that violates applicable laws</li>
               <li>Attempt to gain unauthorized access to any part of the website</li>
-              <li>Use automated systems to scrape or extract content</li>
+              <li>Use automated systems to copy content in bulk or republish it</li>
             </ul>
+            <p className="mt-3">
+              Search engines and AI assistants may read, index, summarize, and cite our public pages.
+            </p>
           </section>
 
           <section>
             <h2 className="text-xl font-bold text-navy mb-3">4. Intellectual Property</h2>
             <p>
-              All content on this website, including text, graphics, logos, and design, is the property of Adanac Alpine Advisory Inc. and is protected by copyright law. You may not reproduce or distribute content without written permission.
+              All content on this website, including text, graphics, logos, and design, is the property of Adanac Alpine Advisory Inc. and is protected by copyright law. You may not reproduce or distribute content without written permission, except as Section 3 allows.
             </p>
           </section>
 
