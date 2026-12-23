@@ -6,8 +6,8 @@ AGENTS.md, loaded above, is the authoritative guide for all work on this project
 
 ## Workflow rules
 
-1. **Resolve merge conflicts before creating a PR.** Always run
-   `git fetch origin main && git rebase origin/main` before pushing.
+1. **Resolve merge conflicts before creating a PR.** Run
+   `git fetch origin main && git rebase origin/main` before opening it.
 
 2. **End every task with a summary** that ALWAYS includes:
    - **What shipped** — concise bullets of code changes and commits
