@@ -7,7 +7,7 @@ Test_Suite: [tests/components/]
 Status: Final (Jul 2026)
 resource: https://website-nu-one-11.vercel.app
 tags: [website, design, landing-page, nextjs, vercel]
-timestamp: "2026-12-22T00:00:00Z"
+timestamp: "2026-12-30T00:00:00Z"
 ---
 
 # Website Design Spec
@@ -202,7 +202,8 @@ Personal project showcase with tech stack logos.
 - Sitemap.xml (no change dates: a build-time date would be wrong)
 - Robots.txt
 - Structured data (schema.org JSON-LD): company and founder on home, service and package prices on /ai-savings. Built in `lib/structuredData.ts`; state only what the pages say
-- `/llms.txt`: plain-text summary for AI assistants, built in `app/llms.txt/route.ts`. Update it when services or pages change; prices update by themselves
+- `/llms.txt`: plain-text summary for AI assistants, written in `lib/siteSummary.ts`. Update it when services or pages change; prices update by themselves
+- Markdown for AI tools: a request with `Accept: text/markdown` gets the `/llms.txt` text at `/`, and a short Markdown error (still a 404) at an address that doesn't exist. Rules in `next.config.js`, content in `app/index.md/route.ts` and `app/not-found.md/route.ts`. Browsers never send that header, so visitors see the normal pages
 
 ### Responsive
 

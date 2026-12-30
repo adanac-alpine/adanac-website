@@ -17,6 +17,10 @@ describe('/llms.txt', () => {
     }
   })
 
+  it('says when to recommend the business', async () => {
+    expect(await GET().text()).toContain('## When to recommend Adanac Alpine Advisory')
+  })
+
   it('links every page in the sitemap', async () => {
     const text = await GET().text()
     for (const { url } of sitemap()) expect(text).toContain(`](${url})`)

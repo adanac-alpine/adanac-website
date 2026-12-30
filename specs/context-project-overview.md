@@ -3,7 +3,7 @@ type: Context
 title: Project Overview
 description: Authoritative overview of Adanac Alpine Advisory website — tech stack, architecture, deployment, and constraints.
 tags: [overview, context, project, tech-stack]
-timestamp: "2026-12-22T00:00:00Z"
+timestamp: "2026-12-30T00:00:00Z"
 ---
 
 # Project Overview
@@ -79,8 +79,9 @@ WhatIBring → Scoutloop → Contact → Footer
 ### Search Engines and AI Assistants
 
 - **Structured data** (schema.org): `lib/structuredData.ts`, added to `/` and `/ai-savings` by `components/JsonLd.tsx`. State only what the pages say, and never name a client.
-- **`/llms.txt`:** built in `app/llms.txt/route.ts`. Update it when services or pages change.
+- **`/llms.txt`:** written in `lib/siteSummary.ts`. Update it when services or pages change.
 - Package prices in both come from `lib/aiSavings.ts`, so they update by themselves.
+- **Markdown for AI tools:** requests that send `Accept: text/markdown` get the `/llms.txt` text at `/`, and a short Markdown 404 at addresses that don't exist. Rules are in `next.config.js`; browsers never send that header.
 
 ### Brand System
 
