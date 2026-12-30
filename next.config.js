@@ -30,13 +30,27 @@ const securityHeaders = [
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
 ]
 
+// AI tools that ask for Markdown get a plain-text version. Browsers never ask for it, so they are unaffected.
+const wantsMarkdown = [{ type: 'header', key: 'accept', value: '(.*)text/markdown(.*)' }]
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   serverExternalPackages: ['@sentry/server-utils', '@apm-js-collab/tracing-hooks'],
   async headers() {
-    return [{ source: '/(.*)', headers: securityHeaders }]
+    return [
+      { source: '/(.*)', headers: securityHeaders },
+      // The home page has two versions, so caches must keep them apart.
+      { source: '/', headers: [{ key: 'Vary', value: 'Accept' }] },
+    ]
+  },
+  async rewrites() {
+    return {
+      beforeFiles: [{ source: '/', has: wantsMarkdown, destination: '/index.md' }],
+      // Checked last, so only addresses that don't exist reach it.
+      fallback: [{ source: '/:path*', has: wantsMarkdown, destination: '/not-found.md' }],
+    }
   },
 }
 
