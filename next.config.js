@@ -39,11 +39,7 @@ const nextConfig = {
   poweredByHeader: false,
   serverExternalPackages: ['@sentry/server-utils', '@apm-js-collab/tracing-hooks'],
   async headers() {
-    return [
-      { source: '/(.*)', headers: securityHeaders },
-      // The home page has two versions, so caches must keep them apart.
-      { source: '/', headers: [{ key: 'Vary', value: 'Accept' }] },
-    ]
+    return [{ source: '/(.*)', headers: securityHeaders }]
   },
   async rewrites() {
     return {
