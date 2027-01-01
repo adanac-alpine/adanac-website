@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/react'
+import GoogleAnalytics from '@/components/GoogleAnalytics'
 import MotionProvider from '@/components/animation/MotionProvider'
 import { SITE_URL } from '@/lib/site'
 import './globals.css'
@@ -74,6 +75,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         <MotionProvider>{children}</MotionProvider>
+        <GoogleAnalytics />
       </body>
       <Analytics />
     </html>

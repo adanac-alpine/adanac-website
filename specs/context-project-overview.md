@@ -3,7 +3,7 @@ type: Context
 title: Project Overview
 description: Authoritative overview of Adanac Alpine Advisory website — tech stack, architecture, deployment, and constraints.
 tags: [overview, context, project, tech-stack]
-timestamp: "2026-12-30T00:00:00Z"
+timestamp: "2027-01-01T00:00:00Z"
 ---
 
 # Project Overview
@@ -64,6 +64,7 @@ components/
 ├── Navigation.tsx      # Fixed nav with scroll-reveal lockup
 ├── Footer.tsx          # Full-screen footer
 ├── PhoneFold.tsx       # Tap-to-open cards on phones (Services, WhatIBring)
+├── GoogleAnalytics.tsx     # Google Tag Manager + Analytics, live site only
 ├── AiSavingsSections.tsx    # /ai-savings page sections
 ├── AiSavingsCalculator.tsx  # /ai-savings calculator
 └── JsonLd.tsx          # Adds structured data to a page, invisible to visitors
@@ -82,6 +83,14 @@ WhatIBring → Scoutloop → Contact → Footer
 - **`/llms.txt`:** written in `lib/siteSummary.ts`. Update it when services or pages change.
 - Package prices in both come from `lib/aiSavings.ts`, so they update by themselves.
 - **Markdown for AI tools:** requests that send `Accept: text/markdown` get the `/llms.txt` text at `/`, and a short Markdown 404 at addresses that don't exist. Rules are in `next.config.js`; browsers never send that header.
+
+### Analytics
+
+- **Vercel Analytics:** no cookies.
+- **Google Analytics** (`G-TJ8S256MVZ`), loaded through Tag Manager (`GTM-WP2HNL7Z`) by `components/GoogleAnalytics.tsx`. Live site only, so previews don't count as visits.
+- **No consent banner, by choice.** To limit what is collected, cookies are deleted when the browser closes and advertising uses are denied. Denying analytics cookies as well would leave visits out of Google's standard reports.
+- The privacy policy (Section 5) describes this setup. Update it when the setup or the Tag Manager container changes.
+- A new tag in the container may also need its address added to the security policy in `next.config.js`.
 
 ### Brand System
 

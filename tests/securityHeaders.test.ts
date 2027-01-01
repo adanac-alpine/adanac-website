@@ -1,8 +1,21 @@
 // @vitest-environment node
 import { createRequire } from 'module'
-import { describe, it, expect } from 'vitest'
+import { afterEach, describe, it, expect, vi } from 'vitest'
 
-const config = createRequire(import.meta.url)('../next.config.js')
+const require = createRequire(import.meta.url)
+const config = require('../next.config.js')
+
+async function cspFor(vercelEnv: string): Promise<string> {
+  vi.stubEnv('VERCEL_ENV', vercelEnv)
+  const path = require.resolve('../next.config.js')
+  delete require.cache[path]
+  const fresh = require(path)
+  const resolved = typeof fresh === 'function' ? await fresh('phase-production-build', { defaultConfig: {} }) : fresh
+  const [rule] = await resolved.headers()
+  return rule.headers.find((h: { key: string }) => h.key === 'Content-Security-Policy').value
+}
+
+afterEach(() => vi.unstubAllEnvs())
 
 describe('security headers', () => {
   it('sends them on every page and allows the services the site depends on', async () => {
@@ -17,5 +30,12 @@ describe('security headers', () => {
     expect(csp).toMatch(/connect-src [^;]*sentry\.io/)
     expect(csp).not.toContain('unsafe-eval')
     expect(headers['X-Content-Type-Options']).toBe('nosniff')
+  })
+
+  it('allows Google Analytics on the live site only', async () => {
+    const live = await cspFor('production')
+    expect(live).toMatch(/script-src [^;]*https:\/\/www\.googletagmanager\.com/)
+    expect(live).toMatch(/connect-src [^;]*https:\/\/\*\.google-analytics\.com/)
+    expect(await cspFor('preview')).not.toContain('google')
   })
 })

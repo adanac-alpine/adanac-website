@@ -20,7 +20,7 @@ export default function PrivacyPolicy() {
         </h1>
 
         <p className="text-sm text-medium-gray mb-8">
-          Effective date: December 2026
+          Effective date: January 2027
         </p>
 
         <div className="prose prose-gray max-w-none space-y-8 text-dark-gray leading-relaxed">
@@ -59,7 +59,7 @@ export default function PrivacyPolicy() {
             <p>We do not sell or trade your personal information. We use the following service providers to run this website and respond to you, and they process information on our behalf:</p>
             <ul className="list-disc pl-6 mt-2 space-y-1">
               <li>Formspree delivers the messages you send through our contact form</li>
-              <li>Google provides our email and the calendar page you use to book a meeting</li>
+              <li>Google provides our email, the calendar page you use to book a meeting, and website analytics</li>
               <li>Vercel hosts this website and provides website analytics</li>
               <li>Sentry provides error and performance monitoring</li>
             </ul>
@@ -79,6 +79,27 @@ export default function PrivacyPolicy() {
                 className="text-glacier-700 hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
               >
                 Vercel Analytics
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>.
+            </p>
+            <p className="mt-3">
+              We also use Google Analytics to understand how the website is used: how many people visit, which pages they view, how long they stay, and actions such as scrolling, clicking a link or starting a form. Google receives your IP address, approximate location, and browser and device type. It sets cookies that hold a random number, not your name, and that are deleted when you close your browser. We have turned off its advertising features, and we do not use it to identify you. You can block it with your browser&apos;s cookie settings or with Google&apos;s{' '}
+              <a
+                href="https://tools.google.com/dlpage/gaoptout"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-glacier-700 hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
+              >
+                opt-out add-on
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>. For more information, see{' '}
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-glacier-700 hover:underline focus-visible:ring-2 focus-visible:ring-glacier focus-visible:ring-offset-2 rounded focus:outline-none"
+              >
+                how Google uses this information
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>.
             </p>
