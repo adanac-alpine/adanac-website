@@ -25,7 +25,7 @@ One-page home page for Adanac Alpine Advisory Inc. — a solo IT consulting prac
 | Domain | `adanacalpine.ca` (registered, DNS configured) |
 | Tech Stack | Next.js (App Router) + Tailwind CSS — versions in the [project overview](context-project-overview.md) |
 | Hosting | Vercel (free tier) |
-| Analytics | Vercel Analytics |
+| Analytics | Vercel Analytics, Google Analytics — see [Analytics](context-project-overview.md#analytics) |
 | Type | Single-page scroll (10 sections) |
 | Vercel Project | `adanac-website` |
 | Production URL | https://www.adanacalpine.ca |
