@@ -9,7 +9,7 @@ Test_Suite: []
 Status: Final (Sep 2026)
 resource: https://adanacalpine.ca
 tags: [dns, email, spf, dkim, dmarc, security]
-timestamp: "2026-09-21T00:00:00Z"
+timestamp: "2027-01-01T00:00:00Z"
 ---
 
 # Email Authentication (SPF / DKIM / DMARC)
@@ -57,7 +57,7 @@ Except DMARC (rechecked 2026-12-22), values on this table reflect the authoritat
 
 - SPF soft-fails (`~all`) unlisted senders; only Google's SPF include is allowed.
 - DKIM uses a 2048-bit RSA key (strong key size, non-expiring, managed by Google).
-- DMARC aggregate reports (`rua`) are delivered to `sergey@adanacalpine.ca`. `rua` was missing and was restored on 2026-12-22; review reports from about 2027-01-05 before moving to `p=quarantine`.
+- DMARC aggregate reports (`rua`) are delivered to `sergey@adanacalpine.ca`. `rua` was missing and was restored on 2026-12-22, so no reports could arrive before then. Review is set for 2027-02-01; see the roadmap below for what must be true before moving to `p=quarantine`.
 - Scope guard: if any third-party service (CRM, newsletter, booking, Stripe receipts) ever sends as `support@` / `admin@` / `hello@` / any `@adanacalpine.ca` address, it must be added to SPF/DKIM **before** DMARC is tightened. DMARC covers all sub-addressed mail automatically — no per-alias records needed.
 
 ## Hardening & Monitoring
@@ -66,9 +66,23 @@ Except DMARC (rechecked 2026-12-22), values on this table reflect the authoritat
 
 | Phase | Policy | Trigger to advance |
 |---|---|---|
-| 1 (now) | `p=none` reporting only | Monitor aggregate reports ~2 weeks |
+| 1 (now) | `p=none` reporting only | All three conditions below are met |
 | 2 | `p=quarantine` | No legit third-party senders failing; reports clean |
 | 3 (optional) | `p=reject` | After sustained clean `quarantine` period |
+
+Conditions for moving to `p=quarantine` (working thresholds, not an official standard):
+
+1. At least 5 aggregate reports, covering normal use (client email, calendar invites, invoices).
+2. No legitimate sender failing SPF/DKIM alignment.
+3. The tools that send from an `@adanacalpine.ca` address are listed and confirmed.
+
+The trigger is evidence, not elapsed time: receivers report only on days they get mail from the domain, and volume is low, so gaps between reports are normal. If reports are still few at the review, condition 3 matters more than the count.
+
+**Report log**
+
+| Period (UTC) | Reporter | Messages | Result |
+|---|---|---|---|
+| 2026-12-31 | Google | 1 | Google server; SPF and DKIM pass |
 
 DMARC `rua` reports can be reviewed via a DMARC parser (e.g. Google Workspace's built-in DMARC reporting, or a third-party analyzer) to confirm only Google sends mail.
 
@@ -91,7 +105,7 @@ dig +short TXT _dmarc.adanacalpine.ca              # DMARC
 | SPF | ✅ Done | Published + verified 2026-09-21 |
 | DKIM | ✅ Done | Key pre-existing; record live; Google auth pending (< 48h banner) |
 | DMARC `p=none` | ✅ Done | `rua` restored + verified 2026-12-22 |
-| DMARC `p=quarantine` | 📅 Planned | After ~2 weeks of clean reports |
+| DMARC `p=quarantine` | 📅 Planned | Review 2027-02-01; needs the three roadmap conditions |
 | Vercel nameserver migration | ❌ Declined | Keep DNS at Porkbun |
 
 ## Citations
