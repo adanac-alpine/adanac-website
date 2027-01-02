@@ -27,4 +27,5 @@
 - [ ] Mid-September: Review whether to register `adanacalpine.com` as redirect/brand protection
 
 ## 2027 Roadmap
+- [ ] Feb 1, 2027: Review DMARC reports and decide whether to move email protection from monitoring to quarantine (conditions in `specs/spec-email-authentication.md`)
 - [ ] Q1 2027: Register "Adanac Alpine Advisory" trademark with CIPO (~$640 CAD, Class 35 + 42)
